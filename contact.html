@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact et réservation | Ferme Basso, Planès</title>
+<meta name="description" content="Contactez la Ferme Basso pour réserver un gîte à Planès : 06 77 75 33 34.">
+<meta name="theme-color" content="#1F2E28">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/logo/favicon-180.png">
+<meta property="og:title" content="Contact et réservation | Ferme Basso, Planès">
+<meta property="og:description" content="Contactez la Ferme Basso pour réserver un gîte à Planès : 06 77 75 33 34.">
+<meta property="og:image" content="assets/logo/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Les gîtes de la Ferme Basso, accueil"><img class="logo" src="assets/logo/trait-clair-240.png" srcset="assets/logo/trait-clair-120.png 139w, assets/logo/trait-clair-240.png 278w, assets/logo/trait-clair-480.png 555w" sizes="148px" alt="" width="148" height="128"></a>
+    <a class="btn resa-mobile" href="reservation.html">Réserver</a>
+    <a class="loupe loupe-mobile" href="recherche.html" aria-label="Rechercher"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale"><a href="gites.html">Les gîtes</a><div class="deroulant"><button type="button" class="deroulant-btn" aria-expanded="false" aria-controls="menu-faire">Que faire<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><div class="sous-menu" id="menu-faire"><a href="planes.html"><b>Directement à Planès</b><small>12 randonnées, une église unique, de l'escalade, un train</small></a><a href="randonnees.html"><b>Randonnées dans la région</b><small>Vallée d'Eyne, Carlit, Bouillouses, Carança</small></a><a href="hiver.html"><b>Neige et ski</b><small>Pistes à 4 km, luge, raquettes, ski de rando</small></a><a href="sports.html"><b>Sports de nature</b><small>Escalade, pêche, VTT, cheval, canyon</small></a><a href="a-decouvrir.html"><b>Culture et visites</b><small>Mont-Louis, Train Jaune, bains chauds, poterie</small></a><a href="avec-des-enfants.html"><b>Avec des enfants</b><small>Luge, poneys, animaux, grotte</small></a><a class="tout" href="tourisme.html#activites">Toutes les activités</a></div></div><a href="la-ferme.html">La ferme</a><a href="infos-pratiques.html">Infos pratiques</a><a href="contact.html" aria-current="page">Contact</a><a class="loupe" href="recherche.html"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Rechercher</span></a><a class="btn" href="reservation.html">Réserver</a></nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="hero short">
+  <img src="assets/photos/planes-neige-2400.jpg" srcset="assets/photos/planes-neige-1200.jpg 1200w, assets/photos/planes-neige-2400.jpg 2400w" sizes="100vw" alt="Planès sous la neige">
+  <div class="wrap"><div><h1>Contact</h1><p>Une question avant de venir ? Marie Françoise et Véronique vous répondent.</p></div></div>
+</section>
+<section id="ecrire"><div class="wrap split haut">
+    <div>
+      <h2>Écrivez-nous</h2>
+      <p>Pour voir les jours libres et réserver en ligne, passez par la page <a href="reservation.html">Réserver</a>.</p>
+      <p class="note">Les champs marqués d'un * sont obligatoires.</p>
+      <form class="form" novalidate data-pre="1" action="envoi.php" method="post" data-envoi="envoi.php"><input type="hidden" name="formulaire" value="contact"><label class="miel" aria-hidden="true">Ne pas remplir<input name="site_web" tabindex="-1" autocomplete="off"></label>
+        <label>Nom *<input name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+        <label class="full">E-mail *<input type="email" name="email" autocomplete="email" required></label>
+        <fieldset class="full"><legend>Quel gîte ? <small>(plusieurs choix possibles)</small></legend><label class="case"><input type="checkbox" name="gite[]" value="Gîte 1"> Gîte 1 <small>(6 à 8 pers.)</small></label><label class="case"><input type="checkbox" name="gite[]" value="Gîte 2"> Gîte 2 <small>(6 à 8 pers.)</small></label><label class="case"><input type="checkbox" name="gite[]" value="Gîte 3"> Gîte 3 <small>(8 à 10 pers.)</small></label><label class="case"><input type="checkbox" name="gite[]" value="Gîte 4"> Gîte 4 <small>(4 à 6 pers.)</small></label><label class="case"><input type="checkbox" name="gite[]" value="Gîte 5"> Gîte 5 <small>(4 à 6 pers.)</small></label></fieldset>
+        <label>Arrivée<input type="date" name="arrivee"></label>
+        <label>Départ<input type="date" name="depart"></label>
+        <label>Nombre de personnes<input type="number" name="personnes" min="1" max="38" inputmode="numeric"></label>
+        <label class="full">Message<textarea name="message" placeholder="Vos questions, l'âge des enfants, les draps…"></textarea></label>
+        <div class="full"><button class="btn" type="submit">Envoyer le message</button></div>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+    <div>
+      <h2>Ou appelez-nous</h2>
+      <p class="coord"><b><a href="tel:+33677753334">06 77 75 33 34</a></b>Véronique</p>
+      <p class="coord"><b>Ferme Basso</b>Chemin Dedella<br>66210 Planès</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=42.4937829588%2C2.14154769975" target="_blank" rel="noopener">Ouvrir dans Google Maps</a><br><a href="infos-pratiques.html#venir">Comment venir</a></p>
+      <figure class="portrait"><img src="assets/photos/ferme-au-loin-1200.webp" srcset="assets/photos/ferme-au-loin-800.webp 800w, assets/photos/ferme-au-loin-1200.webp 1200w" sizes="(max-width:860px) 100vw, 600px" alt="La ferme et ses gîtes, un soir d&#x27;août" loading="lazy"><figcaption>La ferme et ses gîtes, un soir d&#x27;août</figcaption></figure>
+    </div>
+  </div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="pied-marque">
+        <img src="assets/logo/trait-clair-240.png" srcset="assets/logo/trait-clair-480.png 2x" alt="Les gîtes de la Ferme Basso" width="162" height="140" loading="lazy">
+        <div>
+        <h3>Ferme Basso</h3>
+        <p>Cinq gîtes dans une ferme familiale, à Planès, dans le Parc naturel régional des Pyrénées catalanes.</p>
+        <p>Chemin Dedella, 66210 Planès<br><a href="tel:+33677753334">06 77 75 33 34</a></p>
+        </div>
+      </div>
+      <div>
+        <h3>Les gîtes</h3>
+        <ul><li><a href="gite-1.html">Gîte 1, 6 à 8 personnes</a></li><li><a href="gite-2.html">Gîte 2, 6 à 8 personnes</a></li><li><a href="gite-3.html">Gîte 3, 8 à 10 personnes</a></li><li><a href="gite-4.html">Gîte 4, 4 à 6 personnes</a></li><li><a href="gite-5.html">Gîte 5, 4 à 6 personnes</a></li><li><a href="reservation.html">Réserver</a></li></ul>
+      </div>
+      <div>
+        <h3>Votre séjour</h3>
+        <ul><li><a href="tourisme.html">Que faire</a></li><li><a href="planes.html">Directement à Planès</a></li><li><a href="randonnees-depuis-la-ferme.html">Randonnées depuis la ferme</a></li><li><a href="la-ferme.html">La ferme</a></li><li><a href="animations.html">Agenda et offices de tourisme</a></li><li><a href="infos-pratiques.html">Infos pratiques</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+    </div>
+    <div class="bas"><span>© Ferme Basso, Planès</span><nav class="liens-legaux" aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a><a href="cookies.html">Politique des cookies</a><a href="plan-du-site.html">Plan du site</a><a href="garantie-legale.html">Garantie légale</a><a href="retractation.html">Rétractation du contrat</a></nav></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

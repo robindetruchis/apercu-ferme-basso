@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>2. Aller-retour aux Bains de Saint-Thomas (De la gare de Planès à la ferme) - Ferme Basso</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+  </metadata>
+  <trk>
+    <name>2. Aller-retour aux Bains de Saint-Thomas (De la gare de Planès à la ferme) - Ferme Basso</name>
+    <trkseg>
+      <trkpt lat="42.500912" lon="2.136821">
+        <ele>1371.11</ele>
+      </trkpt>
+      <trkpt lat="42.500811" lon="2.136771">
+        <ele>1370.13</ele>
+      </trkpt>
+      <trkpt lat="42.500709" lon="2.136747">
+        <ele>1369.59</ele>
+      </trkpt>
+      <trkpt lat="42.50028" lon="2.136706">
+        <ele>1369.8</ele>
+      </trkpt>
+      <trkpt lat="42.500207" lon="2.136677">
+        <ele>1369.14</ele>
+      </trkpt>
+      <trkpt lat="42.500121" lon="2.1366">
+        <ele>1366.92</ele>
+      </trkpt>
+      <trkpt lat="42.500091" lon="2.136608">
+        <ele>1367.69</ele>
+      </trkpt>
+      <trkpt lat="42.500016" lon="2.136671">
+        <ele>1370.34</ele>
+      </trkpt>
+      <trkpt lat="42.499972" lon="2.136693">
+        <ele>1371</ele>
+      </trkpt>
+      <trkpt lat="42.499797" lon="2.136678">
+        <ele>1373.07</ele>
+      </trkpt>
+      <trkpt lat="42.499677" lon="2.136636">
+        <ele>1373.71</ele>
+      </trkpt>
+      <trkpt lat="42.499241" lon="2.136382">
+        <ele>1379.15</ele>
+      </trkpt>
+      <trkpt lat="42.498796" lon="2.136096">
+        <ele>1387.64</ele>
+      </trkpt>
+      <trkpt lat="42.49865" lon="2.136055">
+        <ele>1389.17</ele>
+      </trkpt>
+      <trkpt lat="42.498396" lon="2.13614">
+        <ele>1393.44</ele>
+      </trkpt>
+      <trkpt lat="42.498201" lon="2.136252">
+        <ele>1396.63</ele>
+      </trkpt>
+      <trkpt lat="42.498095" lon="2.136327">
+        <ele>1397.85</ele>
+      </trkpt>
+      <trkpt lat="42.498078" lon="2.136378">
+        <ele>1399.16</ele>
+      </trkpt>
+      <trkpt lat="42.498142" lon="2.136385">
+        <ele>1400.49</ele>
+      </trkpt>
+      <trkpt lat="42.498268" lon="2.136335">
+        <ele>1400.77</ele>
+      </trkpt>
+      <trkpt lat="42.498286" lon="2.136351">
+        <ele>1401.88</ele>
+      </trkpt>
+      <trkpt lat="42.498274" lon="2.136397">
+        <ele>1404.32</ele>
+      </trkpt>
+      <trkpt lat="42.498133" lon="2.136488">
+        <ele>1405.52</ele>
+      </trkpt>
+      <trkpt lat="42.498068" lon="2.136599">
+        <ele>1408.69</ele>
+      </trkpt>
+      <trkpt lat="42.498029" lon="2.136689">
+        <ele>1412.29</ele>
+      </trkpt>
+      <trkpt lat="42.497919" lon="2.136897">
+        <ele>1412.89</ele>
+      </trkpt>
+      <trkpt lat="42.497862" lon="2.137042">
+        <ele>1414.27</ele>
+      </trkpt>
+      <trkpt lat="42.497835" lon="2.137251">
+        <ele>1417.91</ele>
+      </trkpt>
+      <trkpt lat="42.497738" lon="2.137572">
+        <ele>1424.19</ele>
+      </trkpt>
+      <trkpt lat="42.497671" lon="2.137773">
+        <ele>1424.75</ele>
+      </trkpt>
+      <trkpt lat="42.497344" lon="2.1386">
+        <ele>1436.34</ele>
+      </trkpt>
+      <trkpt lat="42.497185" lon="2.138826">
+        <ele>1439</ele>
+      </trkpt>
+      <trkpt lat="42.49701" lon="2.138997">
+        <ele>1441.79</ele>
+      </trkpt>
+      <trkpt lat="42.496834" lon="2.139112">
+        <ele>1443.77</ele>
+      </trkpt>
+      <trkpt lat="42.496479" lon="2.139295">
+        <ele>1448.18</ele>
+      </trkpt>
+      <trkpt lat="42.496168" lon="2.139403">
+        <ele>1453.68</ele>
+      </trkpt>
+      <trkpt lat="42.495844" lon="2.139458">
+        <ele>1457.62</ele>
+      </trkpt>
+      <trkpt lat="42.495617" lon="2.139546">
+        <ele>1461.59</ele>
+      </trkpt>
+      <trkpt lat="42.495389" lon="2.139634">
+        <ele>1463.2</ele>
+      </trkpt>
+      <trkpt lat="42.494786" lon="2.140076">
+        <ele>1471.61</ele>
+      </trkpt>
+      <trkpt lat="42.494235" lon="2.140397">
+        <ele>1479.45</ele>
+      </trkpt>
+      <trkpt lat="42.493674" lon="2.140516">
+        <ele>1486.42</ele>
+      </trkpt>
+      <trkpt lat="42.49342" lon="2.14064">
+        <ele>1491.25</ele>
+      </trkpt>
+      <trkpt lat="42.493318" lon="2.140853">
+        <ele>1495.03</ele>
+      </trkpt>
+      <trkpt lat="42.493266" lon="2.141005">
+        <ele>1496.79</ele>
+      </trkpt>
+      <trkpt lat="42.493474" lon="2.141231">
+        <ele>1499.81</ele>
+      </trkpt>
+      <trkpt lat="42.493548" lon="2.141709">
+        <ele>1507.6</ele>
+      </trkpt>
+      <trkpt lat="42.493657" lon="2.141723">
+        <ele>1508.02</ele>
+      </trkpt>
+      <trkpt lat="42.493682" lon="2.141717">
+        <ele>1508.41</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

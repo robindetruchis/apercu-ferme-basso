@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="https://gpx.studio" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>4. Lever de soleil depuis Saline - Ferme Basso</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+  </metadata>
+  <trk>
+    <name>4. Lever de soleil depuis Saline - Ferme Basso</name>
+    <trkseg>
+      <trkpt lat="42.493728" lon="2.141706">
+        <ele>1509.11</ele>
+      </trkpt>
+      <trkpt lat="42.493913" lon="2.141664">
+        <ele>1511.96</ele>
+      </trkpt>
+      <trkpt lat="42.494194" lon="2.141645">
+        <ele>1513.09</ele>
+      </trkpt>
+      <trkpt lat="42.494358" lon="2.141657">
+        <ele>1513.22</ele>
+      </trkpt>
+      <trkpt lat="42.494523" lon="2.141698">
+        <ele>1514.52</ele>
+      </trkpt>
+      <trkpt lat="42.494634" lon="2.141737">
+        <ele>1514.82</ele>
+      </trkpt>
+      <trkpt lat="42.494778" lon="2.141817">
+        <ele>1516.47</ele>
+      </trkpt>
+      <trkpt lat="42.494897" lon="2.141869">
+        <ele>1517.68</ele>
+      </trkpt>
+      <trkpt lat="42.495065" lon="2.141922">
+        <ele>1518.93</ele>
+      </trkpt>
+      <trkpt lat="42.49533" lon="2.141987">
+        <ele>1521.27</ele>
+      </trkpt>
+      <trkpt lat="42.495404" lon="2.141992">
+        <ele>1522.53</ele>
+      </trkpt>
+      <trkpt lat="42.495741" lon="2.141912">
+        <ele>1527.83</ele>
+      </trkpt>
+      <trkpt lat="42.49639" lon="2.141784">
+        <ele>1537.07</ele>
+      </trkpt>
+      <trkpt lat="42.496435" lon="2.141783">
+        <ele>1537.62</ele>
+      </trkpt>
+      <trkpt lat="42.496477" lon="2.141794">
+        <ele>1538.19</ele>
+      </trkpt>
+      <trkpt lat="42.496515" lon="2.141825">
+        <ele>1538.68</ele>
+      </trkpt>
+      <trkpt lat="42.496526" lon="2.141872">
+        <ele>1538.83</ele>
+      </trkpt>
+      <trkpt lat="42.496555" lon="2.141872">
+        <ele>1539.07</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
