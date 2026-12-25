@@ -1149,3 +1149,39 @@ section.sous-intro{padding-top:0}
 .encart .tarifs th{text-wrap:balance}
 .compare td.partout{grid-column:1/-1}
 @media (max-width:760px){.compare td.partout::before{content:none}}
+
+/* fiche gîte : des tirages posés sur le bord de la première photo, vers toutes les photos */
+.hero.short.a-tirages{min-height:max(62vh,540px)}
+.hero.short.a-tirages .wrap{padding-top:150px;padding-bottom:108px}
+.tirages{position:relative;z-index:3;margin-top:-64px}
+.tirages a{display:flex;align-items:flex-end;gap:36px;width:fit-content;max-width:100%;text-decoration:none;color:var(--encre)}
+.pile{display:flex}
+.pile>span{flex:none;width:176px;padding:7px 7px 20px;background:#fff;border-radius:3px;box-shadow:0 1px 2px rgba(20,28,25,.2),0 16px 26px -16px rgba(20,28,25,.6);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pile>span+span{margin-left:-14px}
+.pile img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1px}
+.pile>span:nth-child(1){transform:rotate(-3deg)}
+.pile>span:nth-child(2){transform:translateY(7px) rotate(1.6deg)}
+.pile>span:nth-child(3){transform:translateY(-2px) rotate(-1.2deg)}
+.pile>span:nth-child(4){transform:translateY(8px) rotate(2.4deg)}
+.pile>span:nth-child(5){transform:translateY(1px) rotate(-1.8deg)}
+.tirages-lien{display:inline-flex;align-items:center;gap:12px;font:700 1.35rem/1.15 var(--serif);padding-bottom:12px;white-space:nowrap}
+.tirages-lien svg{box-sizing:content-box;padding:10px;border-radius:50%;background:var(--bouton);color:#fff;transition:background .2s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.tirages a:hover .tirages-lien span,.tirages a:focus-visible .tirages-lien span{text-decoration:underline;text-decoration-color:var(--granit);text-underline-offset:5px}
+.tirages a:hover svg,.tirages a:focus-visible svg{background:var(--bouton-survol);transform:translateY(4px)}
+.tirages a:hover .pile>span:nth-child(odd){transform:translateY(-8px) rotate(-1deg)}
+.tirages a:hover .pile>span:nth-child(even){transform:translateY(-3px) rotate(1deg)}
+.tirages a:focus-visible{outline:3px solid var(--granit);outline-offset:10px;border-radius:4px}
+.tirages+section{padding-top:56px}
+@media (max-width:1180px){.pile>span{width:148px}.tirages a{gap:26px}.tirages-lien{padding-bottom:4px}}
+@media (max-width:960px){.pile>span{width:120px}.pile>span:nth-child(5){display:none}.tirages{margin-top:-50px}.tirages a{gap:20px}.tirages-lien{padding-bottom:0}}
+@media (max-width:760px){.hero.short.a-tirages{min-height:440px}.hero.short.a-tirages .wrap{padding-top:140px;padding-bottom:76px}.tirages{margin-top:-48px}.tirages a{flex-direction:column;align-items:flex-start;gap:20px;width:100%}.pile{width:100%}.pile>span{flex:1 1 0;width:auto;min-width:0;padding:5px 5px 13px}.pile>span+span{margin-left:-9px}.pile>span:nth-child(4){display:none}.tirages-lien{padding:0;font-size:1.3rem}.tirages+section{padding-top:36px}}
+@media print{.tirages{display:none}}
+/* gîte 4 : la photo de couverture est en hauteur, on garde la table et la charpente */
+.hero img[src*="i0d631581daa8d5e3"]{object-position:50% 50%}
+.gite-carte img[src*="i0d631581daa8d5e3"],.autres img[src*="i0d631581daa8d5e3"],.resa-gites img[src*="i0d631581daa8d5e3"]{object-position:50% 60%}
+.hero img[src*="gite-3-salon"]{object-position:50% 58%}
+.visite-photos.paire{margin-top:28px}
+.visite-photos.paire figure:first-child{grid-column:auto}
+.visite-photos.paire figure img{aspect-ratio:1}
+#photos{scroll-margin-top:20px}
+@media (min-width:861px){.visite-photos:not(.paire) figure:first-child img{aspect-ratio:4/3}}

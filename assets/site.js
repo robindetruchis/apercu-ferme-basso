@@ -121,6 +121,16 @@ document.querySelectorAll('.video[data-youtube]').forEach(v => {
   });
 });
 
+// Fiche gîte : « Voir les photos ». Les calendriers d'Elloha peuvent grandir pendant la descente : on se recale à l'arrivée.
+document.querySelectorAll('[data-vers-photos]').forEach(l => l.addEventListener('click', () => {
+  const but = document.getElementById('photos'); let libre = false;
+  const stop = () => { libre = true; };
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(t => addEventListener(t, stop, { once: true, passive: true }));
+  [1200, 2200, 3500].forEach(d => setTimeout(() => {
+    if (!libre && Math.abs(but.getBoundingClientRect().top - (parseFloat(getComputedStyle(but).scrollMarginTop) || 0)) > 40) but.scrollIntoView();
+  }, d));
+}));
+
 // Visionneuse photo
 const boutons = [...document.querySelectorAll('[data-full]')];
 if (boutons.length) {
