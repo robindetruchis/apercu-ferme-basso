@@ -28,7 +28,7 @@ INLINE = {"a", "b", "strong", "em", "i", "small", "span", "br"}
 TOKEN = re.compile(r"(<!--.*?-->|<(?:script|style|svg|iframe)\b.*?</(?:script|style|svg|iframe)>|<[^>]+>)", re.S)
 ATTRS = re.compile(r'\b(alt|aria-label|placeholder|content)=(["\'])(.*?)\2', re.S)
 LETTER = re.compile(r"[^\W\d_]")
-MEASURE = re.compile(r"[\d\s,]+ (?:m²|m|km)(?:, \d+ min)?")  # same in every language
+MEASURE = re.compile(r"[\d\s,]+ (?:m²|m|km)(?:, [\d ]+(?:h|min)(?: \d+)?)?")  # same in every language
 
 # Blocks dropped from translated pages: they only lead to French content.
 DROP = [

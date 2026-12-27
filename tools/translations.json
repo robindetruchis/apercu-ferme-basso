@@ -2104,6 +2104,26 @@
   "Les vostres preguntes, l'edat dels infants, els llençols…",
   "Your questions, the children's ages, bed linen…"
  ],
+ "En venant du sud": [
+  "Viniendo del sur",
+  "Venint del sud",
+  "Coming from the south"
+ ],
+ "Gérone": [
+  "Gerona",
+  "Girona",
+  "Girona"
+ ],
+ "Barcelone": [
+  "Barcelona",
+  "Barcelona",
+  "Barcelona"
+ ],
+ "Temps estimés, sans circulation ni neige.": [
+  "Tiempos estimados, sin tráfico ni nieve.",
+  "Temps estimats, sense trànsit ni neu.",
+  "Estimated times, without traffic or snow."
+ ],
  "Gîte 1, 6 à 8 personnes": [
   "Gîte 1, de 6 a 8 personas",
   "Gîte 1, de 6 a 8 persones",
@@ -2427,6 +2447,7 @@
  "www.esf-cambredaze.net": null,
  "capcir-nordique.com": null,
  "www.neigescatalanes.com": null,
+ "Puigcerdà": null,
  "Gîte 1": null,
  "Gîte 2": null,
  "Gîte 3": null,
