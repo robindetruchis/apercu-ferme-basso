@@ -44,10 +44,10 @@
   "Contacte",
   "Contact"
  ],
- "Gîtes et locations de la Ferme BASSO à Planès, près de Font-Romeu et du Cambre d'Aze": [
-  "Alojamientos rurales de la Ferme Basso en Planès, cerca de Font-Romeu y del Cambre d'Aze",
-  "Allotjaments rurals de la Ferme Basso a Planès, a prop de Font-romeu i del Cambra d'Ase",
-  "Ferme Basso holiday gîtes in Planès, near Font-Romeu and the Cambre d'Aze"
+ "5 gîtes à Planès, près de Font-Romeu | Ferme Basso": [
+  "5 alojamientos en Planès, cerca de Font-Romeu | Ferme Basso",
+  "5 allotjaments a Planès, a prop de Font-romeu | Ferme Basso",
+  "5 gîtes in Planès, near Font-Romeu | Ferme Basso"
  ],
  "La Ferme BASSO vous accueille dans ses cinq gîtes ruraux à Planès, au cœur du Parc naturel régional des Pyrénées catalanes, à 20 minutes de Font-Romeu.": [
   "La Ferme Basso le recibe en sus cinco alojamientos rurales en Planès, en el corazón del Parque natural regional de los Pirineos catalanes, a 20 minutos de Font-Romeu.",
@@ -94,10 +94,10 @@
   "Buscar allotjament",
   "Find my gîte"
  ],
- "5 gîtes au cœur des Pyrénées catalanes": [
-  "5 alojamientos en el corazón de los Pirineos catalanes",
-  "5 allotjaments al cor dels Pirineus catalans",
-  "5 gîtes in the heart of the Catalan Pyrenees"
+ "Choisir votre gîte": [
+  "Elegir alojamiento",
+  "Triar allotjament",
+  "Choose your gîte"
  ],
  "Comparer les cinq gîtes": [
   "Comparar los cinco alojamientos",
@@ -469,10 +469,10 @@
   "Els allotjaments de la Ferme Basso a Planès",
   "The Ferme Basso gîtes in Planès"
  ],
- "Cinq locations meublées, toutes au calme, toutes avec la montagne à la fenêtre.": [
-  "Cinco alojamientos amueblados, todos tranquilos, todos con la montaña en la ventana.",
-  "Cinc allotjaments moblats, tots tranquils, tots amb la muntanya a la finestra.",
-  "Five furnished holiday lets, all peaceful, all with the mountains at the window."
+ "Locations meublées, toutes au calme, toutes avec la montagne à la fenêtre.": [
+  "Alojamientos amueblados, todos tranquilos, todos con la montaña en la ventana.",
+  "Allotjaments moblats, tots tranquils, tots amb la muntanya a la finestra.",
+  "Furnished holiday lets, all peaceful, all with the mountains at the window."
  ],
  "Les gîtes 1, 2 et 3 occupent l'ancienne bergerie ; les gîtes 4 et 5, le corps de ferme.": [
   "Los gîtes 1, 2 y 3 ocupan el antiguo redil; los gîtes 4 y 5, la casa principal.",
@@ -684,10 +684,10 @@
   "Preus i reserva",
   "Prices and booking"
  ],
- "Dans l'ancienne bergerie. 6 à 8 personnes, 70 m², 3 chambres.": [
-  "En el antiguo redil. De 6 a 8 personas, 70 m², 3 habitaciones.",
-  "A l'antic corral d'ovelles. De 6 a 8 persones, 70 m², 3 habitacions.",
-  "In the old sheepfold. Sleeps 6 to 8, 70 m², 3 bedrooms."
+ "Dans l'ancienne bergerie. 70 m², 3 chambres.": [
+  "En el antiguo redil. 70 m², 3 habitaciones.",
+  "A l'antic corral d'ovelles. 70 m², 3 habitacions.",
+  "In the old sheepfold. 70 m², 3 bedrooms."
  ],
  "Le gîte 1 occupe une partie de l'ancienne bergerie de la ferme. Au rez-de-chaussée, la grande pièce de vie réunit cuisine équipée et coin salon autour du poêle ; à l'étage, deux chambres mansardées.": [
   "El gîte 1 ocupa una parte del antiguo redil de la granja. En la planta baja, la gran sala reúne la cocina equipada y la zona de estar alrededor de la estufa de leña; arriba, dos habitaciones abuhardilladas.",
@@ -934,10 +934,10 @@
   "<b>Dues nits com a mínim.</b> Neteja, aigua i wifi inclosos. Calefacció, llençols i tovalloles a part: <a>detalls</a>.",
   "<b>Two nights minimum.</b> Cleaning, water and Wi-Fi included. Heating, bed linen and towels are extra: <a>details</a>."
  ],
- "Bois, cheminée et vue sur le village. 6 à 8 personnes, 70 m², 3 chambres.": [
-  "Madera, chimenea y vistas al pueblo. De 6 a 8 personas, 70 m², 3 habitaciones.",
-  "Fusta, llar de foc i vistes al poble. De 6 a 8 persones, 70 m², 3 habitacions.",
-  "Wood, open fire and village views. Sleeps 6 to 8, 70 m², 3 bedrooms."
+ "Bois, cheminée et vue sur le village. 70 m², 3 chambres.": [
+  "Madera, chimenea y vistas al pueblo. 70 m², 3 habitaciones.",
+  "Fusta, llar de foc i vistes al poble. 70 m², 3 habitacions.",
+  "Wood, open fire and village views. 70 m², 3 bedrooms."
  ],
  "Voisin du gîte 1 dans l'ancienne bergerie, le gîte 2 donne sur le jardin de la ferme, le haut du village de Planès et les sommets alentour. Cuisine, cheminée, planchers en bois : on s'y sent vite chez soi.": [
   "Vecino del gîte 1 en el antiguo redil, el gîte 2 da al jardín de la granja, a la parte alta de Planès y a las cumbres de alrededor. Cocina, chimenea, suelos de madera: enseguida se siente uno en casa.",
@@ -989,10 +989,10 @@
   "La vista a l'hivern",
   "The view in winter"
  ],
- "Le grand gîte des familles. 8 à 10 personnes, 100 m², 4 chambres, 2 salles d'eau.": [
-  "El gran alojamiento familiar. De 8 a 10 personas, 100 m², 4 habitaciones, 2 cuartos de baño.",
-  "El gran allotjament familiar. De 8 a 10 persones, 100 m², 4 habitacions, 2 banys.",
-  "The big family gîte. Sleeps 8 to 10, 100 m², 4 bedrooms, 2 shower rooms."
+ "Le grand gîte des familles. 100 m², 4 chambres, 2 salles d'eau.": [
+  "El gran alojamiento familiar. 100 m², 4 habitaciones, 2 cuartos de baño.",
+  "El gran allotjament familiar. 100 m², 4 habitacions, 2 banys.",
+  "The big family gîte. 100 m², 4 bedrooms, 2 shower rooms."
  ],
  "Le plus grand des cinq gîtes, pensé pour les familles nombreuses et les retrouvailles. Depuis l'ancienne bergerie, la vue file sur la vallée, le Cambre d'Aze et le haut du village.": [
   "El mayor de los cinco alojamientos, pensado para familias numerosas y reencuentros. Desde el antiguo redil, la vista se extiende sobre el valle, el Cambre d'Aze y la parte alta del pueblo.",
@@ -1099,10 +1099,10 @@
   "El prat i la barbacoa",
   "The meadow and the barbecue"
  ],
- "Sous les toits de la ferme. 4 à 6 personnes, 66 m², 2 chambres.": [
-  "Bajo los tejados de la granja. De 4 a 6 personas, 66 m², 2 habitaciones.",
-  "Sota les teulades de la granja. De 4 a 6 persones, 66 m², 2 habitacions.",
-  "Under the farm's rooftops. Sleeps 4 to 6, 66 m², 2 bedrooms."
+ "Sous les toits de la ferme. 66 m², 2 chambres.": [
+  "Bajo los tejados de la granja. 66 m², 2 habitaciones.",
+  "Sota les teulades de la granja. 66 m², 2 habitacions.",
+  "Under the farm's rooftops. 66 m², 2 bedrooms."
  ],
  "Installé au premier étage, sous le toit du corps de ferme, le gîte 4 est un nid douillet pour un couple avec enfants ou deux couples d'amis.": [
   "En la primera planta, bajo el tejado de la casa principal, el gîte 4 es un nido acogedor para una pareja con niños o dos parejas de amigos.",
@@ -1144,10 +1144,10 @@
   "Cap a les habitacions",
   "Towards the bedrooms"
  ],
- "Sous la charpente centenaire. 4 à 6 personnes, 73 m², 2 chambres.": [
-  "Bajo las vigas centenarias. De 4 a 6 personas, 73 m², 2 habitaciones.",
-  "Sota l'embigat centenari. De 4 a 6 persones, 73 m², 2 habitacions.",
-  "Under century-old timbers. Sleeps 4 to 6, 73 m², 2 bedrooms."
+ "Sous la charpente centenaire. 73 m², 2 chambres.": [
+  "Bajo las vigas centenarias. 73 m², 2 habitaciones.",
+  "Sota l'embigat centenari. 73 m², 2 habitacions.",
+  "Under century-old timbers. 73 m², 2 bedrooms."
  ],
  "Sous le toit du corps de ferme, la charpente aux poutres centenaires donne au gîte 5 toute son âme. Le salon avec coin cuisine se prête aux soirées en famille ou entre amis, avec vue sur le haut village de Planès.": [
   "Bajo el tejado de la casa principal, las vigas centenarias dan al gîte 5 toda su alma. El salón con cocina integrada invita a las veladas en familia o entre amigos, con vistas a la parte alta de Planès.",
@@ -1679,10 +1679,10 @@
   "Neu i esquí: les estacions a prop de Planès | Ferme Basso",
   "Snow and skiing: resorts around Planès | Ferme Basso"
  ],
- "Les stations des neiges Catalanes": [
-  "Las estaciones de esquí catalanas",
-  "Les estacions de neu catalanes",
-  "The Catalan ski resorts"
+ "Skier près de Planès, dans les Neiges catalanes": [
+  "Esquiar cerca de Planès, en las Neiges Catalanes",
+  "Esquiar a prop de Planès, a les Neiges Catalanes",
+  "Skiing near Planès, in the Neiges Catalanes"
  ],
  "Glisse et paysages exceptionnels": [
   "Esquí y paisajes excepcionales",
@@ -2432,5 +2432,40 @@
  "Gîte 2": null,
  "Gîte 3": null,
  "Gîte 4": null,
- "Gîte 5": null
+ "Gîte 5": null,
+ "Gîte 1 à Planès, pour 6 à 8 personnes": [
+  "Gîte 1 en Planès, de 6 a 8 personas",
+  "Gîte 1 a Planès, de 6 a 8 persones",
+  "Gîte 1 in Planès, sleeps 6 to 8"
+ ],
+ "Gîte 2 à Planès, pour 6 à 8 personnes": [
+  "Gîte 2 en Planès, de 6 a 8 personas",
+  "Gîte 2 a Planès, de 6 a 8 persones",
+  "Gîte 2 in Planès, sleeps 6 to 8"
+ ],
+ "Gîte 3 à Planès, pour 8 à 10 personnes": [
+  "Gîte 3 en Planès, de 8 a 10 personas",
+  "Gîte 3 a Planès, de 8 a 10 persones",
+  "Gîte 3 in Planès, sleeps 8 to 10"
+ ],
+ "Gîte 4 à Planès, pour 4 à 6 personnes": [
+  "Gîte 4 en Planès, de 4 a 6 personas",
+  "Gîte 4 a Planès, de 4 a 6 persones",
+  "Gîte 4 in Planès, sleeps 4 to 6"
+ ],
+ "Gîte 5 à Planès, pour 4 à 6 personnes": [
+  "Gîte 5 en Planès, de 4 a 6 personas",
+  "Gîte 5 a Planès, de 4 a 6 persones",
+  "Gîte 5 in Planès, sleeps 4 to 6"
+ ],
+ "Cinq gîtes de montagne à Planès, au cœur des Pyrénées catalanes": [
+  "Cinco alojamientos de montaña en Planès, en el corazón de los Pirineos catalanes",
+  "Cinc allotjaments de muntanya a Planès, al cor dels Pirineus catalans",
+  "Five mountain gîtes in Planès, in the heart of the Catalan Pyrenees"
+ ],
+ "Cinq gîtes à la ferme, de 4 à 10 personnes": [
+  "Cinco alojamientos en la granja, de 4 a 10 personas",
+  "Cinc allotjaments a la granja, de 4 a 10 persones",
+  "Five gîtes on the farm, sleeping 4 to 10"
+ ]
 }
