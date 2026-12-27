@@ -1,4 +1,4 @@
-// Texts that site.js writes itself, keyed by the French text. Loaded only by the es/, ca/ and en/ pages.
+// Texts that site.js writes itself or receives from envoi.php, keyed by the French text. Loaded only by the es/, ca/ and en/ pages.
 window.TEXTES = {
   es: {
     'Fermer': 'Cerrar',
@@ -22,6 +22,11 @@ window.TEXTES = {
     "L'envoi n'a pas fonctionné d'ici.": 'No se ha podido enviar desde aquí.',
     'Envoyer avec ma messagerie': 'Enviar con mi correo',
     'ou appelez le': 'o llame al',
+    'Merci, votre message est envoyé.': 'Gracias, su mensaje se ha enviado.',
+    'Le formulaire est incomplet ou mal rempli. Vérifiez-le, ou appelez le 06 77 75 33 34.': 'El formulario está incompleto o mal rellenado. Revíselo o llame al 06 77 75 33 34.',
+    'Votre message contient trop de liens. Retirez-les, puis renvoyez-le.': 'Su mensaje contiene demasiados enlaces. Quítelos y vuelva a enviarlo.',
+    "Votre message a été pris pour celui d'un robot. Appelez le 06 77 75 33 34.": 'Su mensaje se ha confundido con el de un robot. Llame al 06 77 75 33 34.',
+    'Trop de messages envoyés depuis votre connexion. Réessayez dans une heure, ou appelez le 06 77 75 33 34.': 'Demasiados mensajes enviados desde su conexión. Vuelva a intentarlo dentro de una hora o llame al 06 77 75 33 34.',
   },
   ca: {
     'Fermer': 'Tancar',
@@ -45,6 +50,11 @@ window.TEXTES = {
     "L'envoi n'a pas fonctionné d'ici.": "No s'ha pogut enviar des d'aquí.",
     'Envoyer avec ma messagerie': 'Enviar amb el meu correu',
     'ou appelez le': 'o truqueu al',
+    'Merci, votre message est envoyé.': "Gràcies, el vostre missatge s'ha enviat.",
+    'Le formulaire est incomplet ou mal rempli. Vérifiez-le, ou appelez le 06 77 75 33 34.': 'El formulari està incomplet o mal emplenat. Reviseu-lo o truqueu al 06 77 75 33 34.',
+    'Votre message contient trop de liens. Retirez-les, puis renvoyez-le.': 'El vostre missatge conté massa enllaços. Traieu-los i torneu a enviar-lo.',
+    "Votre message a été pris pour celui d'un robot. Appelez le 06 77 75 33 34.": "El vostre missatge s'ha confós amb el d'un robot. Truqueu al 06 77 75 33 34.",
+    'Trop de messages envoyés depuis votre connexion. Réessayez dans une heure, ou appelez le 06 77 75 33 34.': "Massa missatges enviats des de la vostra connexió. Torneu-ho a provar d'aquí a una hora o truqueu al 06 77 75 33 34.",
   },
   en: {
     'Fermer': 'Close',
@@ -68,5 +78,10 @@ window.TEXTES = {
     "L'envoi n'a pas fonctionné d'ici.": 'Sending did not work from here.',
     'Envoyer avec ma messagerie': 'Send with my email app',
     'ou appelez le': 'or call',
+    'Merci, votre message est envoyé.': 'Thank you, your message has been sent.',
+    'Le formulaire est incomplet ou mal rempli. Vérifiez-le, ou appelez le 06 77 75 33 34.': 'The form is incomplete or not filled in correctly. Please check it, or call 06 77 75 33 34.',
+    'Votre message contient trop de liens. Retirez-les, puis renvoyez-le.': 'Your message contains too many links. Remove them, then send it again.',
+    "Votre message a été pris pour celui d'un robot. Appelez le 06 77 75 33 34.": 'Your message was mistaken for one from a robot. Please call 06 77 75 33 34.',
+    'Trop de messages envoyés depuis votre connexion. Réessayez dans une heure, ou appelez le 06 77 75 33 34.': 'Too many messages sent from your connection. Try again in an hour, or call 06 77 75 33 34.',
   },
 }[document.documentElement.lang];
