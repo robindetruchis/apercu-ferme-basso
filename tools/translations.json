@@ -1094,6 +1094,11 @@
   "La barbacoa",
   "The barbecue"
  ],
+ "Le pré et le barbecue": [
+  "El prado y la barbacoa",
+  "El prat i la barbacoa",
+  "The meadow and the barbecue"
+ ],
  "Sous les toits de la ferme. 4 à 6 personnes, 66 m², 2 chambres.": [
   "Bajo los tejados de la granja. De 4 a 6 personas, 66 m², 2 habitaciones.",
   "Sota les teulades de la granja. De 4 a 6 persones, 66 m², 2 habitacions.",
@@ -1123,6 +1128,11 @@
   "El salón y la cocina",
   "La sala i la cuina",
   "The living room and kitchen"
+ ],
+ "Le séjour, depuis la cuisine": [
+  "El salón, desde la cocina",
+  "La sala, des de la cuina",
+  "The living room, from the kitchen"
  ],
  "L'autre chambre avec lit double": [
   "La otra habitación con cama doble",
@@ -2389,20 +2399,20 @@
   "8 places a les habitacions i 2 més al sofà llit de la sala.",
   "Sleeps 8 in the bedrooms, plus 2 on the living-room sofa bed."
  ],
- "Voir les 7 photos": [
-  "Ver las 7 fotos",
-  "Veure les 7 fotos",
-  "See the 7 photos"
+ "Voir les 9 photos": [
+  "Ver las 9 fotos",
+  "Veure les 9 fotos",
+  "See the 9 photos"
  ],
- "Voir les 8 photos": [
-  "Ver las 8 fotos",
-  "Veure les 8 fotos",
-  "See the 8 photos"
+ "Voir les 10 photos": [
+  "Ver las 10 fotos",
+  "Veure les 10 fotos",
+  "See the 10 photos"
  ],
- "Voir les 11 photos": [
-  "Ver las 11 fotos",
-  "Veure les 11 fotos",
-  "See the 11 photos"
+ "Voir les 12 photos": [
+  "Ver las 12 fotos",
+  "Veure les 12 fotos",
+  "See the 12 photos"
  ],
  "Voir les 16 photos": [
   "Ver las 16 fotos",
