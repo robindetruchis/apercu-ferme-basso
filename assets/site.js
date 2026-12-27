@@ -1,6 +1,8 @@
 document.documentElement.classList.add('js');
 // Translated pages load i18n.js first; French pages keep the text as written here
 const tr = fr => (window.TEXTES && window.TEXTES[fr]) || fr;
+// Folder of the scripts and tracks: es/, ca/ and en/ pages are one level below
+const ASSETS = document.documentElement.lang === 'fr' ? 'assets/' : '../assets/';
 const calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // En-tête : devient opaque quand on fait défiler la page
@@ -38,20 +40,20 @@ document.addEventListener('keydown', e => {
 const loupes = [...document.querySelectorAll('.loupe')];
 if (loupes.length && window.HTMLDialogElement && !document.querySelector('[data-recherche=page]')) {
   const dlg = document.createElement('dialog');
-  dlg.className = 'cherche'; dlg.setAttribute('aria-label', 'Rechercher sur le site');
-  dlg.innerHTML = `<form class="cherche-page" action="recherche.html" role="search"><label class="sr-only" for="q-loupe">Votre recherche</label><input id="q-loupe" type="search" name="q" placeholder="Activité pour enfants, Wi-Fi, luge…" autocomplete="off"><button class="btn" type="submit">Chercher</button><button type="button" class="cherche-fermer" aria-label="Fermer la recherche">✕</button></form>
-    <div class="sugg">${['Avec des enfants', 'Quand il pleut', 'Sans voiture', 'Luge', 'Bains chauds', 'Prix', 'Wi-Fi'].map(t => `<button type="button">${t}</button>`).join('')}</div><p class="r-etat" role="status"></p><ol class="r-liste"></ol>`;
+  dlg.className = 'cherche'; dlg.setAttribute('aria-label', tr('Rechercher sur le site'));
+  dlg.innerHTML = `<form class="cherche-page" action="recherche.html" role="search"><label class="sr-only" for="q-loupe">${tr('Votre recherche')}</label><input id="q-loupe" type="search" name="q" placeholder="${tr('Activité pour enfants, Wi-Fi, luge…')}" autocomplete="off"><button class="btn" type="submit">${tr('Chercher')}</button><button type="button" class="cherche-fermer" aria-label="${tr('Fermer la recherche')}">✕</button></form>
+    <div class="sugg">${['Avec des enfants', 'Quand il pleut', 'Sans voiture', 'Luge', 'Bains chauds', 'Prix', 'Wi-Fi'].map(t => `<button type="button">${tr(t)}</button>`).join('')}</div><p class="r-etat" role="status"></p><ol class="r-liste"></ol>`;
   document.body.append(dlg);
   const q = dlg.querySelector('input'), liste = dlg.querySelector('.r-liste'), etat = dlg.querySelector('.r-etat');
   const script = src => new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.append(s); });
   let pret;
-  const charge = () => pret || (pret = script('assets/recherche-index.js').then(() => script('assets/recherche.js')).catch(() => { pret = null; etat.textContent = "La recherche n'a pas pu se charger."; }));
+  const charge = () => pret || (pret = script(ASSETS === 'assets/' ? 'assets/recherche-index.js' : 'recherche-index.js').then(() => script(ASSETS + 'recherche.js')).catch(() => { pret = null; etat.textContent = tr("La recherche n'a pas pu se charger."); }));
   const montre = async () => {
     const v = q.value.trim(); await charge(); if (v !== q.value.trim() || !window.chercherSite) return;
     const L = v ? chercherSite(q.value) : [];
     dlg.classList.toggle('a-cherche', !!v);
     liste.innerHTML = L.slice(0, 6).map(carteRecherche).join('');
-    etat.innerHTML = !v ? '' : L.length > 6 ? `<a href="recherche.html?q=${encodeURIComponent(v)}">Voir les ${L.length} résultats</a>` : L.length ? `${L.length} résultat${L.length > 1 ? 's' : ''}` : 'Rien trouvé. Essayez un seul mot, ou appelez Véronique : <a href="tel:+33677753334">06 77 75 33 34</a>.';
+    etat.innerHTML = !v ? '' : L.length > 6 ? `<a href="recherche.html?q=${encodeURIComponent(v)}">${tr('Voir les {n} résultats').replace('{n}', L.length)}</a>` : L.length ? tr(L.length > 1 ? '{n} résultats' : '{n} résultat').replace('{n}', L.length) : tr('Rien trouvé. Essayez un seul mot, ou appelez Véronique : <a href="tel:+33677753334">06 77 75 33 34</a>.');
   };
   loupes.forEach(l => l.addEventListener('click', e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); if (nav && nav.classList.contains('open')) menuMobile(false); dlg.showModal(); charge(); q.focus(); q.select(); }));
   let tq; q.addEventListener('input', () => { clearTimeout(tq); tq = setTimeout(montre, 90); });
@@ -115,11 +117,11 @@ document.querySelectorAll('.carrousel').forEach(c => {
   c.querySelector('.c-suiv').onclick = () => piste.scrollBy({ left: pas(), behavior: calme ? 'auto' : 'smooth' });
 });
 
-// YouTube video of la-ferme.html (French only), loaded on click
+// YouTube video of la-ferme.html, loaded on click
 document.querySelectorAll('.video[data-youtube]').forEach(v => {
   v.querySelector('.lecture').addEventListener('click', () => {
     const id = v.dataset.youtube;
-    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Un été à la ferme" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Ouvrir sur YouTube</a>`;
+    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${tr('Un été à la ferme')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">${tr('Ouvrir sur YouTube')}</a>`;
   });
 });
 

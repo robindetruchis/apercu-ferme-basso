@@ -3,7 +3,7 @@
 
 The French pages at the root are the only source. Edit them, then run:
 
-    python3 tools/translate.py            # write the translated pages
+    python3 tools/translate.py            # write the translated pages, schema.org data and search indexes
     python3 tools/translate.py --missing  # list French strings without translation
 
 Translations live in tools/translations.json, keyed by the French text:
@@ -15,32 +15,26 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote_plus
 
 import schema
+import search_index
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["es", "ca", "en"]
-PAGES = ["index", "gites", "gite-1", "gite-2", "gite-3", "gite-4", "gite-5",
-         "reservation", "infos-pratiques", "hiver", "contact"]
+# Every page is translated, except the old addresses that only redirect.
+PAGES = [f.stem for f in sorted(ROOT.glob("*.html"))
+         if 'http-equiv="refresh"' not in f.read_text(encoding="utf8").lower()]
 NAMES = {"fr": "Français", "es": "Español", "ca": "Català", "en": "English"}
 CHOOSE = {"fr": "Choisir la langue", "es": "Elegir idioma", "ca": "Triar la llengua", "en": "Choose language"}
 
 # Tags that belong to a sentence; any other tag ends the current text run.
 INLINE = {"a", "b", "strong", "em", "i", "small", "span", "br"}
 TOKEN = re.compile(r"(<!--.*?-->|<(?:script|style|svg|iframe)\b.*?</(?:script|style|svg|iframe)>|<[^>]+>)", re.S)
-ATTRS = re.compile(r'\b(alt|aria-label|placeholder|content)=(["\'])(.*?)\2', re.S)
+ATTRS = re.compile(r'\b(alt|aria-label|placeholder|content|title|data-resume)=(["\'])(.*?)\2', re.S)
+MAP_POINT = re.compile(r'(?<=&quot;nom&quot;: &quot;).*?(?=&quot;)')  # place names on the walk maps (data-points)
 LETTER = re.compile(r"[^\W\d_]")
 MEASURE = re.compile(r"[\d\s,]+ (?:m²|m|km)(?:, [\d ]+(?:h|min)(?: \d+)?)?")  # same in every language
-
-# Blocks dropped from translated pages: they only lead to French content.
-DROP = [
-    r'<a\b[^>]*class="loupe[^>]*>.*?</a>',                       # site search (French index)
-    r'<section class="alt-bg" id="livre-dor">.*?</section>',     # guest book, written in French
-    r'<a href="#livre-dor">.*?</a>',
-    r"<section class=\"alt-bg\"><div class=\"wrap\"><h2>D'autres idées</h2>.*?</section>",
-]
-# The activity menu becomes two links: the translated winter page and the French index.
-MENU = '<a href="hiver.html">Neige et ski</a><a href="tourisme.html">Que faire</a>'
 
 strings = json.loads((ROOT / "tools/translations.json").read_text(encoding="utf8"))
 missing = {}
@@ -50,6 +44,8 @@ def translate(text, lang, page):
     """Translate one string, keeping the spaces around it."""
     key = re.sub(r"\s+", " ", html.unescape(text)).strip()
     words = re.sub(r"<[^>]+>", "", key)
+    if key not in strings and MEASURE.fullmatch(words) and lang == "en":  # "1 275,5 m" is "1,275.5 m" in English
+        return re.sub(r"(\d)\s(\d{3})\b", r"\1,\2", text.replace(",", ".", 1) if re.search(r"\d,\d", text) else text)
     if key not in strings and (not LETTER.search(words) or MEASURE.fullmatch(words)):
         return text
     if key.startswith("Agrandir : "):  # photo buttons: "Enlarge: <caption>"
@@ -156,15 +152,8 @@ def translate_attrs(source, lang, page):
         if t.startswith("<meta") and not re.search(r'(name="description"|property="og:(title|description)")', t):
             return t
         return ATTRS.sub(lambda a: f'{a[1]}="{html.escape(html.unescape(translate(a[3], lang, page)))}"', t)
-    return re.sub(r"<[a-zA-Z][^>]*>", tag, source)
-
-
-def link(m):
-    """Keep links inside the language; send the others to the French page."""
-    page, rest = m.group(1), m.group(2)
-    if page in PAGES:
-        return m.group(0)
-    return f'href="../{page}.html{rest}" hreflang="fr"'
+    source = re.sub(r"<[a-zA-Z][^>]*>", tag, source)
+    return MAP_POINT.sub(lambda m: translate(m.group(0), lang, page), source)
 
 
 def switcher(lang, page):
@@ -191,15 +180,14 @@ SWITCHER = re.compile(r'<div class="deroulant langues">.*?</div></div>', re.S)
 def build(page, lang):
     s = (ROOT / f"{page}.html").read_text(encoding="utf8")
     s = SWITCHER.sub("<!--langues-->", s)
-    for pattern in DROP:
-        s = re.sub(pattern, "", s, flags=re.S)
-    menu = MENU.replace(f'"{page}.html"', f'"{page}.html" aria-current="page"')
-    s = re.sub(r'<div class="deroulant">.*?</div></div>', menu, s, count=1, flags=re.S)
     s = s.replace('<html lang="fr">', f'<html lang="{lang}">')
     s = translate_attrs(translate_body(s, lang, page), lang, page)
+    s = re.sub(r"<sup></sup>\s*", "", s)  # "XVI<sup>e</sup> siècle" is "siglo XVI" in Spanish and Catalan
+    s = re.sub(r'(<a href="recherche\.html\?q=)[^"]*(">([^<]*)</a>)',  # suggested searches: search for the translated words
+               lambda m: m[1] + quote_plus(html.unescape(m[3])) + m[2], s)
+    s = s.replace('src="assets/recherche-index.js"', 'src="recherche-index.js"')  # one search index per language
     s = re.sub(r'(?<=[\s"])assets/', "../assets/", s)
     s = re.sub(r'(action|data-envoi)="envoi\.php"', r'\1="../envoi.php"', s)
-    s = re.sub(r'href="([a-z0-9-]+)\.html([^"]*)"', link, s)
     s = s.replace('<script src="../assets/site.js">', '<script src="../assets/i18n.js"></script>\n<script src="../assets/site.js">')
     return s.replace("<!--langues-->", switcher(lang, page))
 
@@ -221,6 +209,7 @@ def main():
             (ROOT / lang / f"{page}.html").write_text(s, encoding="utf8")
         print(f"{len(pages)} pages written")
         schema.main()
+        search_index.main()
 
 
 if __name__ == "__main__":

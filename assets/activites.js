@@ -10,7 +10,7 @@
     });
     zone.classList.toggle('montre-age', k === 'enfants');
     B.forEach(b => b.setAttribute('aria-pressed', b.dataset.f === k));
-    compte.textContent = `${n} activité${n > 1 ? 's' : ''}`;
+    compte.textContent = tr(n > 1 ? '{n} activités' : '{n} activité').replace('{n}', n);
   };
   B.forEach(b => b.addEventListener('click', () => { filtre(b.dataset.f); history.replaceState(null, '', b.dataset.f ? `?pour=${b.dataset.f}#activites` : location.pathname); }));
   const k = new URLSearchParams(location.search).get('pour');
