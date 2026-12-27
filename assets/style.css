@@ -836,6 +836,19 @@ section.serre{padding:72px 0}
 .chiffres thead th{color:var(--lauze)}
 @media (max-width:760px){.gpx{grid-template-columns:1fr}.gpx .btn{justify-self:stretch;justify-content:center;text-align:center;border-radius:28px}.zone-profil{height:200px}}
 .recit{padding-top:0}
+/* Hike pages: the story and photos come right after the title, before the map */
+.tete+.recit{padding-top:56px}
+.rando-tete .actions{margin-top:22px}
+/* Story without text: one wide photo */
+.recit .grande figure{margin:0}
+.recit .grande img{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:var(--radius)}
+@media (max-width:860px){.recit .grande img{aspect-ratio:4/3}}
+/* Practical notes under the GPX (train, night, baths) */
+.apres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 48px}
+.apres p{max-width:66ch}
+.rando p+[data-rando]{margin-top:30px}
+/* Hikes without photos: the story lines up with the title */
+.recit .etroit{max-width:var(--max)}
 .recit .h2-petit:first-child{margin-top:0}
 .recit .mosaique{margin-top:48px}
 .recit .conseil{margin:28px 0 0}
