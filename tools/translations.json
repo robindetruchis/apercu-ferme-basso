@@ -2467,5 +2467,95 @@
   "Cinco alojamientos en la granja, de 4 a 10 personas",
   "Cinc allotjaments a la granja, de 4 a 10 persones",
   "Five gîtes on the farm, sleeping 4 to 10"
+ ],
+ "Questions fréquentes": [
+  "Preguntas frecuentes",
+  "Preguntes freqüents",
+  "Frequently asked questions"
+ ],
+ "Combien de nuits au minimum ?": [
+  "¿Cuántas noches como mínimo?",
+  "Quantes nits com a mínim?",
+  "What is the minimum stay?"
+ ],
+ "Deux nuits. Arrivée à partir de 16 h, départ avant 10 h.": [
+  "Dos noches. Llegada a partir de las 16 h, salida antes de las 10 h.",
+  "Dues nits. Arribada a partir de les 16 h, sortida abans de les 10 h.",
+  "Two nights. Arrive from 4 pm, leave before 10 am."
+ ],
+ "Quels lits, et à quel étage ?": [
+  "¿Qué camas hay y en qué piso?",
+  "Quins llits hi ha i a quin pis?",
+  "Which beds, and on which floor?"
+ ],
+ "Au rez-de-chaussée, une chambre avec un lit double. À l'étage, une chambre avec un lit double et une autre avec un lit de 100 cm et un lit simple. Le canapé-lit du séjour ajoute deux places.": [
+  "En la planta baja, una habitación con cama doble. En el piso de arriba, una habitación con cama doble y otra con una cama de 100 cm y una individual. El sofá cama del salón añade dos plazas.",
+  "A la planta baixa, una habitació amb llit doble. Al pis de dalt, una habitació amb llit doble i una altra amb un llit de 100 cm i un d'individual. El sofà llit de la sala afegeix dues places.",
+  "On the ground floor, a bedroom with a double bed. Upstairs, a bedroom with a double bed and another with a 100 cm bed and a single bed. The sofa bed in the living room sleeps two more."
+ ],
+ "Y a-t-il du Wi-Fi ?": [
+  "¿Hay wifi?",
+  "Hi ha wifi?",
+  "Is there Wi-Fi?"
+ ],
+ "Pas de Wi-Fi dans ce gîte, mais un très bon réseau 5G.": [
+  "En este alojamiento no hay wifi, pero sí muy buena cobertura 5G.",
+  "En aquest allotjament no hi ha wifi, però sí molt bona cobertura 5G.",
+  "No Wi-Fi in this gîte, but a very good 5G signal."
+ ],
+ "Qu'est-ce qui n'est pas compris ?": [
+  "¿Qué no está incluido?",
+  "Què no hi està inclòs?",
+  "What is not included?"
+ ],
+ "Le chauffage, les draps et le linge de toilette. Les tarifs sont sur Elloha.": [
+  "La calefacción, las sábanas y las toallas. Las tarifas están en Elloha.",
+  "La calefacció, els llençols i les tovalloles. Les tarifes són a Elloha.",
+  "Heating, bed linen and towels. Prices are on Elloha."
+ ],
+ "Peut-on venir avec un animal ?": [
+  "¿Se puede venir con un animal?",
+  "Es pot venir amb un animal?",
+  "Can we bring a pet?"
+ ],
+ "Oui, sur demande : appelez Véronique au <a>06 77 75 33 34</a> avant de réserver.": [
+  "Sí, bajo petición: llame a Véronique al <a>+33 6 77 75 33 34</a> antes de reservar.",
+  "Sí, a petició: truqueu a Véronique al <a>+33 6 77 75 33 34</a> abans de reservar.",
+  "Yes, on request: call Véronique on <a>+33 6 77 75 33 34</a> before you book."
+ ],
+ "Où sont le ski, les courses et le train ?": [
+  "¿Dónde están el esquí, la compra y el tren?",
+  "On són l'esquí, la compra i el tren?",
+  "Where are the skiing, the shops and the train?"
+ ],
+ "La station du Cambre d'Aze est à 4 km, l'épicerie à 3 km, la gare de Planès à 1,2 km. Le Train Jaune s'y arrête à la demande. Il faut ensuite remonter jusqu'à la ferme par un chemin en terre, avec 140 m de dénivelé : c'est faisable, mais pas facile non plus.": [
+  "La estación de esquí del Cambre d'Aze está a 4 km, la tienda de comestibles a 3 km y la estación de tren de Planès a 1,2 km. El Tren Amarillo para allí bajo petición. Después hay que subir hasta la granja por un camino de tierra, con 140 m de desnivel: se puede hacer, pero tampoco es fácil.",
+  "L'estació d'esquí del Cambra d'Ase és a 4 km, la botiga de queviures a 3 km i l'estació de tren de Planès a 1,2 km. El Tren Groc hi para a petició. Després cal pujar fins a la granja per un camí de terra, amb 140 m de desnivell: es pot fer, però tampoc és fàcil.",
+  "The Cambre d'Aze ski resort is 4 km away, the grocery shop 3 km and Planès station 1.2 km. The Yellow Train stops there on request. You then walk up to the farm on a dirt track, with a 140 m climb: doable, but not easy either."
+ ],
+ "Au rez-de-chaussée, une chambre avec un lit double. À l'étage, une chambre avec un lit double et une autre avec deux lits simples. Le canapé-lit du séjour ajoute deux places.": [
+  "En la planta baja, una habitación con cama doble. En el piso de arriba, una habitación con cama doble y otra con dos camas individuales. El sofá cama del salón añade dos plazas.",
+  "A la planta baixa, una habitació amb llit doble. Al pis de dalt, una habitació amb llit doble i una altra amb dos llits individuals. El sofà llit de la sala afegeix dues places.",
+  "On the ground floor, a bedroom with a double bed. Upstairs, a bedroom with a double bed and another with two single beds. The sofa bed in the living room sleeps two more."
+ ],
+ "Au rez-de-chaussée, deux chambres avec chacune un lit double. À l'étage, une chambre avec un lit double et une autre avec deux lits simples. Le canapé-lit du séjour ajoute deux places.": [
+  "En la planta baja, dos habitaciones con una cama doble cada una. En el piso de arriba, una habitación con cama doble y otra con dos camas individuales. El sofá cama del salón añade dos plazas.",
+  "A la planta baixa, dues habitacions amb un llit doble cadascuna. Al pis de dalt, una habitació amb llit doble i una altra amb dos llits individuals. El sofà llit de la sala afegeix dues places.",
+  "On the ground floor, two bedrooms, each with a double bed. Upstairs, a bedroom with a double bed and another with two single beds. The sofa bed in the living room sleeps two more."
+ ],
+ "Tout est au premier étage : deux chambres avec chacune un lit double. Le canapé-lit du séjour ajoute deux places.": [
+  "Todo está en el primer piso: dos habitaciones con una cama doble cada una. El sofá cama del salón añade dos plazas.",
+  "Tot és al primer pis: dues habitacions amb un llit doble cadascuna. El sofà llit de la sala afegeix dues places.",
+  "Everything is on the first floor: two bedrooms, each with a double bed. The sofa bed in the living room sleeps two more."
+ ],
+ "Oui, le Wi-Fi est compris dans le prix.": [
+  "Sí, el wifi está incluido en el precio.",
+  "Sí, el wifi està inclòs en el preu.",
+  "Yes, Wi-Fi is included in the price."
+ ],
+ "Tout est sous le toit : une chambre avec un lit double et une autre avec deux lits simples. Le canapé-lit du séjour ajoute deux places.": [
+  "Todo está bajo el tejado: una habitación con cama doble y otra con dos camas individuales. El sofá cama del salón añade dos plazas.",
+  "Tot és sota la teulada: una habitació amb llit doble i una altra amb dos llits individuals. El sofà llit de la sala afegeix dues places.",
+  "Everything is under the roof: a bedroom with a double bed and another with two single beds. The sofa bed in the living room sleeps two more."
  ]
 }
