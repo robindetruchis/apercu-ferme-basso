@@ -214,8 +214,8 @@ document.querySelectorAll('form.form').forEach(form => {
     const bouton = form.querySelector('[type=submit]'); bouton.disabled = true; msg.textContent = tr('Envoi en cours…');
     try {
       const r = await fetch(form.dataset.envoi, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) }), j = await r.json();
-      if (!j.ok) { msg.classList.add('erreur'); msg.textContent = j.message; if (r.status >= 500) throw 0; }
-      else { msg.textContent = j.message; form.reset(); }
+      if (!j.ok) { msg.classList.add('erreur'); msg.textContent = tr(j.message); if (r.status >= 500) throw 0; }
+      else { msg.textContent = tr(j.message); form.reset(); }
     } catch {
       msg.classList.add('erreur');
       msg.innerHTML = `${tr("L'envoi n'a pas fonctionné d'ici.")} <a class="btn" href="${parMessagerie(form).replace(/"/g, '&quot;')}">${tr('Envoyer avec ma messagerie')}</a> ${tr('ou appelez le')} <a href="tel:+33677753334">06 77 75 33 34</a>.`;
