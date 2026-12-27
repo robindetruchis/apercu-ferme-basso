@@ -16,6 +16,8 @@ import re
 import sys
 from pathlib import Path
 
+import schema
+
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["es", "ca", "en"]
 PAGES = ["index", "gites", "gite-1", "gite-2", "gite-3", "gite-4", "gite-5",
@@ -218,6 +220,7 @@ def main():
             (ROOT / lang).mkdir(exist_ok=True)
             (ROOT / lang / f"{page}.html").write_text(s, encoding="utf8")
         print(f"{len(pages)} pages written")
+        schema.main()
 
 
 if __name__ == "__main__":
