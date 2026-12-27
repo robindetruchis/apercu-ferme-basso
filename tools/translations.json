@@ -599,20 +599,10 @@
   "L'aigua",
   "Water"
  ],
- "L'électricité, jusqu'à 8 kWh par jour": [
-  "La electricidad, hasta 8 kWh al día",
-  "L'electricitat, fins a 8 kWh al dia",
-  "Electricity, up to 8 kWh a day"
- ],
  "Le gaz en bouteille, si le gîte a une gazinière": [
   "El gas en bombona, si hay cocina de gas",
   "El gas en bombona, si hi ha cuina de gas",
   "Bottled gas, if the gîte has a gas cooker"
- ],
- "Le Wi-Fi, au gîte 2": [
-  "El wifi, en el gîte 2",
-  "El wifi, al gîte 2",
-  "Wi-Fi, in gîte 2"
  ],
  "Le Wi-Fi": [
   "El wifi",
@@ -648,11 +638,6 @@
   "No incluido",
   "No inclòs",
   "Not included"
- ],
- "L'électricité au-delà de 8 kWh par jour, dont le chauffage": [
-  "La electricidad a partir de 8 kWh al día, incluida la calefacción",
-  "L'electricitat a partir de 8 kWh al dia, inclosa la calefacció",
-  "Electricity beyond 8 kWh a day, heating included"
  ],
  "Les draps et le linge de toilette, à réserver": [
   "Las sábanas y las toallas, con reserva previa",
@@ -819,26 +804,6 @@
   "Rentadora i assecadora comunes",
   "Shared washing machine and tumble dryer"
  ],
- "Draps en option : 10 € par lit": [
-  "Sábanas opcionales: 10 € por cama",
-  "Llençols opcionals: 10 € per llit",
-  "Optional bed linen: 10 € per bed"
- ],
- "Linge de toilette en option : 10 € par personne": [
-  "Toallas opcionales: 10 € por persona",
-  "Tovalloles opcionals: 10 € per persona",
-  "Optional towels: 10 € per person"
- ],
- "Les draps, en option : 10 € par lit": [
-  "Las sábanas, opcionales: 10 € por cama",
-  "Els llençols, opcionals: 10 € per llit",
-  "Bed linen, optional: 10 € per bed"
- ],
- "Le linge de toilette, en option : 10 € par personne": [
-  "Las toallas, opcionales: 10 € por persona",
-  "Les tovalloles, opcionals: 10 € per persona",
-  "Towels, optional: 10 € per person"
- ],
  "Draps et linge de toilette en option, à réserver": [
   "Sábanas y toallas opcionales, con reserva previa",
   "Llençols i tovalloles opcionals, amb reserva prèvia",
@@ -863,16 +828,6 @@
   "<b>Dos noches como mínimo.</b> Limpieza y agua incluidas. Calefacción, sábanas y toallas aparte: <a>detalles</a>.",
   "<b>Dues nits com a mínim.</b> Neteja i aigua incloses. Calefacció, llençols i tovalloles a part: <a>detalls</a>.",
   "<b>Two nights minimum.</b> Cleaning and water included. Heating, bed linen and towels are extra: <a>details</a>."
- ],
- "<b>Deux nuits minimum.</b> Ménage, eau et Wi-Fi compris. Électricité au-delà de 8 kWh par jour, draps et serviettes en plus : <a>le détail</a>.": [
-  "<b>Dos noches como mínimo.</b> Limpieza, agua y wifi incluidos. Electricidad a partir de 8 kWh al día, sábanas y toallas aparte: <a>detalles</a>.",
-  "<b>Dues nits com a mínim.</b> Neteja, aigua i wifi inclosos. Electricitat a partir de 8 kWh al dia, llençols i tovalloles a part: <a>detalls</a>.",
-  "<b>Two nights minimum.</b> Cleaning, water and Wi-Fi included. Electricity beyond 8 kWh a day, bed linen and towels are extra: <a>details</a>."
- ],
- "<b>Deux nuits minimum.</b> Ménage et eau compris. Électricité au-delà de 8 kWh par jour, draps et serviettes en plus : <a>le détail</a>.": [
-  "<b>Dos noches como mínimo.</b> Limpieza y agua incluidas. Electricidad a partir de 8 kWh al día, sábanas y toallas aparte: <a>detalles</a>.",
-  "<b>Dues nits com a mínim.</b> Neteja i aigua incloses. Electricitat a partir de 8 kWh al dia, llençols i tovalloles a part: <a>detalls</a>.",
-  "<b>Two nights minimum.</b> Cleaning and water included. Electricity beyond 8 kWh a day, bed linen and towels are extra: <a>details</a>."
  ],
  "Réserver ce gîte": [
   "Reservar este alojamiento",
@@ -963,6 +918,21 @@
   "Ampliar",
   "Ampliar",
   "Enlarge"
+ ],
+ "Le Wi-Fi, aux gîtes 4 et 5": [
+  "El wifi, en los gîtes 4 y 5",
+  "El wifi, als gîtes 4 i 5",
+  "Wi-Fi, in gîtes 4 and 5"
+ ],
+ "Tarifs sur Elloha.": [
+  "Tarifas en Elloha.",
+  "Tarifes a Elloha.",
+  "Prices on Elloha."
+ ],
+ "<b>Deux nuits minimum.</b> Ménage, eau et Wi-Fi compris. Chauffage, draps et linge de toilette en plus : <a>le détail</a>.": [
+  "<b>Dos noches como mínimo.</b> Limpieza, agua y wifi incluidos. Calefacción, sábanas y toallas aparte: <a>detalles</a>.",
+  "<b>Dues nits com a mínim.</b> Neteja, aigua i wifi inclosos. Calefacció, llençols i tovalloles a part: <a>detalls</a>.",
+  "<b>Two nights minimum.</b> Cleaning, water and Wi-Fi included. Heating, bed linen and towels are extra: <a>details</a>."
  ],
  "Bois, cheminée et vue sur le village. 6 à 8 personnes, 70 m², 3 chambres.": [
   "Madera, chimenea y vistas al pueblo. De 6 a 8 personas, 70 m², 3 habitaciones.",
@@ -1269,10 +1239,10 @@
   "El preu",
   "The price"
  ],
- "Le vrai prix est celui qu'Elloha affiche avec vos dates ; ceux du reste du site sont indicatifs. Le ménage et l'eau sont compris. L'électricité au-delà de 8 kWh par jour, les draps et les serviettes sont en plus : <a>le détail</a>.": [
-  "El precio real es el que muestra Elloha con sus fechas; los del resto del sitio son orientativos. La limpieza y el agua están incluidas. La electricidad a partir de 8 kWh al día, las sábanas y las toallas van aparte: <a>detalles</a>.",
-  "El preu real és el que mostra Elloha amb les vostres dates; els de la resta del web són orientatius. La neteja i l'aigua estan incloses. L'electricitat a partir de 8 kWh al dia, els llençols i les tovalloles van a part: <a>detalls</a>.",
-  "The actual price is the one Elloha shows with your dates; prices elsewhere on this site are a guide. Cleaning and water are included. Electricity beyond 8 kWh a day, bed linen and towels are extra: <a>details</a>."
+ "Le vrai prix est celui qu'Elloha affiche avec vos dates ; ceux du reste du site sont indicatifs. Le ménage et l'eau sont compris. Le chauffage, les draps et les serviettes sont en plus : <a>le détail</a>.": [
+  "El precio real es el que muestra Elloha con sus fechas; los del resto del sitio son orientativos. La limpieza y el agua están incluidas. La calefacción, las sábanas y las toallas van aparte: <a>detalles</a>.",
+  "El preu real és el que mostra Elloha amb les vostres dates; els de la resta del web són orientatius. La neteja i l'aigua estan incloses. La calefacció, els llençols i les tovalloles van a part: <a>detalls</a>.",
+  "The actual price is the one Elloha shows with your dates; prices elsewhere on this site are a guide. Cleaning and water are included. Heating, bed linen and towels are extra: <a>details</a>."
  ],
  "Une question, un animal, un grand groupe": [
   "Una pregunta, una mascota, un grupo grande",
