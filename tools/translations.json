@@ -834,10 +834,10 @@
   "Reservar aquest allotjament",
   "Book this gîte"
  ],
- "Voir les jours libres": [
-  "Ver los días libres",
-  "Veure els dies lliures",
-  "See free dates"
+ "Voir les disponibilités": [
+  "Ver la disponibilidad",
+  "Veure la disponibilitat",
+  "See availability"
  ],
  "Prix <b>à titre indicatif</b>, pour 2027. Le vrai prix s'affiche sur Elloha, avec vos dates. Une question ? <a>Écrivez-nous</a>.": [
   "Precio <b>orientativo</b>, para 2027. El precio real aparece en Elloha, con sus fechas. ¿Una pregunta? <a>Escríbanos</a>.",
@@ -1209,10 +1209,10 @@
   "La cerca s'obre en una pestanya nova, a Elloha, el nostre servei de reserves. No passa res? <a>Obriu-la aquí</a>.",
   "The search opens in a new tab on Elloha, our booking service. Nothing happening? <a>Open it here</a>."
  ],
- "Les jours libres": [
-  "Los días libres",
-  "Els dies lliures",
-  "Free dates"
+ "Disponibilités": [
+  "Disponibilidad",
+  "Disponibilitat",
+  "Availability"
  ],
  "En vert, au moins un gîte est libre. Cliquez sur votre jour d'arrivée pour voir lesquels.": [
   "En verde, hay al menos un alojamiento libre. Haga clic en su día de llegada para ver cuáles.",
@@ -2139,10 +2139,10 @@
   "El gîte 1",
   "Gîte 1"
  ],
- "Les jours libres du gîte 1": [
-  "Los días libres del gîte 1",
-  "Els dies lliures del gîte 1",
-  "Free dates for gîte 1"
+ "Disponibilités du gîte 1": [
+  "Disponibilidad del gîte 1",
+  "Disponibilitat del gîte 1",
+  "Availability of gîte 1"
  ],
  "Gîte 1 <small>(6 à 8 pers.)</small>": [
   "Gîte 1 <small>(6 a 8 pers.)</small>",
@@ -2189,10 +2189,10 @@
   "El gîte 2",
   "Gîte 2"
  ],
- "Les jours libres du gîte 2": [
-  "Los días libres del gîte 2",
-  "Els dies lliures del gîte 2",
-  "Free dates for gîte 2"
+ "Disponibilités du gîte 2": [
+  "Disponibilidad del gîte 2",
+  "Disponibilitat del gîte 2",
+  "Availability of gîte 2"
  ],
  "Gîte 2 <small>(6 à 8 pers.)</small>": [
   "Gîte 2 <small>(6 a 8 pers.)</small>",
@@ -2244,10 +2244,10 @@
   "El gîte 3",
   "Gîte 3"
  ],
- "Les jours libres du gîte 3": [
-  "Los días libres del gîte 3",
-  "Els dies lliures del gîte 3",
-  "Free dates for gîte 3"
+ "Disponibilités du gîte 3": [
+  "Disponibilidad del gîte 3",
+  "Disponibilitat del gîte 3",
+  "Availability of gîte 3"
  ],
  "Gîte 3 <small>(8 à 10 pers.)</small>": [
   "Gîte 3 <small>(8 a 10 pers.)</small>",
@@ -2309,10 +2309,10 @@
   "El gîte 4",
   "Gîte 4"
  ],
- "Les jours libres du gîte 4": [
-  "Los días libres del gîte 4",
-  "Els dies lliures del gîte 4",
-  "Free dates for gîte 4"
+ "Disponibilités du gîte 4": [
+  "Disponibilidad del gîte 4",
+  "Disponibilitat del gîte 4",
+  "Availability of gîte 4"
  ],
  "Gîte 4 <small>(4 à 6 pers.)</small>": [
   "Gîte 4 <small>(4 a 6 pers.)</small>",
@@ -2364,10 +2364,10 @@
   "El gîte 5",
   "Gîte 5"
  ],
- "Les jours libres du gîte 5": [
-  "Los días libres del gîte 5",
-  "Els dies lliures del gîte 5",
-  "Free dates for gîte 5"
+ "Disponibilités du gîte 5": [
+  "Disponibilidad del gîte 5",
+  "Disponibilitat del gîte 5",
+  "Availability of gîte 5"
  ],
  "Gîte 5 <small>(4 à 6 pers.)</small>": [
   "Gîte 5 <small>(4 a 6 pers.)</small>",
