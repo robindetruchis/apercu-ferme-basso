@@ -589,16 +589,21 @@ section.serre{padding:72px 0}
 @media (max-width:760px){.tete .wrap{grid-template-columns:1fr;gap:20px}}
 
 /* ---------- Accueil ---------- */
-.hero.accueil{min-height:min(92vh,900px)}
-.hero.accueil .wrap{padding-bottom:104px}
+/* Home hero: 90px short of the screen so the booking bar shows without scrolling, capped at 3/4 of its former height */
+.hero.accueil{min-height:min(100vh - 90px,827px);padding:0}
+.hero.accueil .wrap{padding-top:92px;padding-bottom:80px}
+.hero.accueil .logo-hero{width:clamp(260px,42vh,400px)}
+.hero.accueil .logo-hero-halo{margin-bottom:8px;padding-top:0;padding-bottom:0}
+.hero.accueil h1{max-width:none;font-size:clamp(2.1rem,4vw,3.4rem)}
+.hero.accueil p{margin-bottom:0}
 .pose{position:relative;z-index:5;margin-top:-52px}
 .recherche{display:grid;grid-template-columns:.8fr 1fr 1fr auto;gap:16px;align-items:end;background:#fff;border-radius:10px;padding:20px 24px;box-shadow:0 24px 50px -28px rgba(10,16,14,.7)}
 .recherche label{display:flex;flex-direction:column;gap:4px;font-weight:700;color:var(--encre);font-size:1rem}
 .recherche select,.recherche input{font:inherit;font-weight:400;padding:11px 12px;min-height:48px;width:100%;border:1.5px solid #c9cdc5;border-radius:6px;background:#fff;color:var(--encre)}
 .recherche .btn{min-height:48px;justify-content:center;white-space:nowrap}
-@media (max-width:860px){.recherche{grid-template-columns:1fr 1fr;padding:18px}.recherche label:first-child{grid-column:1/-1}.recherche .btn{grid-column:1/-1}.recherche input{min-width:0}.hero.accueil .wrap{padding-bottom:84px}}
+@media (max-width:860px){.recherche{grid-template-columns:1fr 1fr;padding:18px}.recherche label:first-child{grid-column:1/-1}.recherche .btn{grid-column:1/-1}.recherche input{min-width:0}.hero.accueil{min-height:min(100vh - 230px,827px)}.hero.accueil .wrap{padding-bottom:76px}}
 .nos-gites{padding-top:80px}
-@media (max-width:760px){.hero.accueil{min-height:86vh}.nos-gites{padding-top:52px}}
+@media (max-width:760px){.hero.accueil{min-height:0}.hero.accueil .logo-hero{width:190px}.nos-gites{padding-top:52px}}
 
 /* ---------- Cartes des gîtes ---------- */
 .gites-cartes{display:grid;grid-template-columns:repeat(6,1fr);gap:32px 24px;margin-top:32px}

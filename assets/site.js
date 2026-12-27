@@ -171,12 +171,12 @@ if (boutons.length) {
   });
 }
 
-// Formulaires (contact, livre d'or, rétractation) : envoi.php les transmet par e-mail à la famille.
+// Formulaires (contact, livre d'or) : envoi.php les transmet par e-mail à la famille.
 // Si l'envoi ne marche pas (site ouvert sur l'ordinateur, hébergeur sans PHP), on propose la messagerie du visiteur, message déjà rempli.
 const parMessagerie = form => {
-  const noms = { nom: 'Nom', email: 'E-mail', telephone: 'Téléphone', 'gite[]': 'Gîte', arrivee: 'Arrivée', depart: 'Départ', personnes: 'Personnes', sejour: 'Séjour', reservation: 'Réservation', articles: 'Articles', motif: 'Motif', message: 'Message' };
+  const noms = { nom: 'Nom', email: 'E-mail', telephone: 'Téléphone', 'gite[]': 'Gîte', arrivee: 'Arrivée', depart: 'Départ', personnes: 'Personnes', sejour: 'Séjour', message: 'Message' };
   const d = new FormData(form), corps = Object.entries(noms).map(([k, t]) => [t, d.getAll(k).filter(Boolean).map(v => /^\d{4}-\d\d-\d\d$/.test(v) ? v.split('-').reverse().join('/') : v).join(', ')]).filter(([, v]) => v).map(([t, v]) => `${t} : ${v}`).join('\n');
-  const sujet = { contact: 'Question sur les gîtes', 'livre-dor': "Un mot pour le livre d'or", retractation: 'Rétractation' }[d.get('formulaire')] || 'Message';
+  const sujet = { contact: 'Question sur les gîtes', 'livre-dor': "Un mot pour le livre d'or" }[d.get('formulaire')] || 'Message';
   return `mailto:${['vs.gatefait', 'gmail.com'].join('@')}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
 };
 document.querySelectorAll('form.form').forEach(form => {
