@@ -1,4 +1,6 @@
 document.documentElement.classList.add('js');
+// Translated pages load i18n.js first; French pages keep the text as written here
+const tr = fr => (window.TEXTES && window.TEXTES[fr]) || fr;
 const calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // En-tête : devient opaque quand on fait défiler la page
@@ -10,7 +12,7 @@ window.addEventListener('scroll', majHeader, { passive: true });
 // Menu mobile
 const burger = document.querySelector('.burger');
 const nav = document.querySelector('.nav');
-const menuMobile = o => { nav.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.textContent = o ? 'Fermer' : 'Menu'; if (o) header.classList.add('scrolled'); else majHeader(); };
+const menuMobile = o => { nav.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.textContent = tr(o ? 'Fermer' : 'Menu'); if (o) header.classList.add('scrolled'); else majHeader(); };
 if (burger) burger.addEventListener('click', () => menuMobile(!nav.classList.contains('open')));
 
 // Menu « Que faire » : clic, survol, clavier (Échap le referme)
@@ -80,7 +82,7 @@ document.querySelectorAll('[data-gite-elloha]').forEach(z => {
 
 // Fiche Google : chargée seulement au clic
 document.querySelectorAll('[data-google]').forEach(z => z.querySelector('button').addEventListener('click', () => {
-  z.innerHTML = `<iframe src="${z.dataset.google}" title="Fiche Google des gîtes de la Ferme Basso : note, avis et plan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
+  z.innerHTML = `<iframe src="${z.dataset.google}" title="${tr('Fiche Google des gîtes de la Ferme Basso : note, avis et plan')}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
 }));
 
 // Effet d'onde au clic sur les boutons
@@ -117,7 +119,7 @@ document.querySelectorAll('.carrousel').forEach(c => {
 document.querySelectorAll('.video[data-youtube]').forEach(v => {
   v.querySelector('.lecture').addEventListener('click', () => {
     const id = v.dataset.youtube;
-    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Présentation des gîtes de la Ferme Basso" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Ouvrir sur YouTube</a>`;
+    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${tr('Présentation des gîtes de la Ferme Basso')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">${tr('Ouvrir sur YouTube')}</a>`;
   });
 });
 
@@ -138,8 +140,8 @@ if (boutons.length) {
   lb.className = 'lightbox';
   lb.setAttribute('role', 'dialog');
   lb.setAttribute('aria-modal', 'true');
-  lb.setAttribute('aria-label', 'Photo agrandie');
-  lb.innerHTML = '<img alt=""><button class="fermer">Fermer ✕</button><button class="prec" aria-label="Photo précédente">‹</button><button class="suiv" aria-label="Photo suivante">›</button><p class="legende"></p><span class="compteur"></span>';
+  lb.setAttribute('aria-label', tr('Photo agrandie'));
+  lb.innerHTML = `<img alt=""><button class="fermer">${tr('Fermer')} ✕</button><button class="prec" aria-label="${tr('Photo précédente')}">‹</button><button class="suiv" aria-label="${tr('Photo suivante')}">›</button><p class="legende"></p><span class="compteur"></span>`;
   document.body.appendChild(lb);
   const img = lb.querySelector('img'), cpt = lb.querySelector('.compteur'), leg = lb.querySelector('.legende');
   let i = 0, retour = null;
@@ -171,12 +173,12 @@ if (boutons.length) {
   });
 }
 
-// Formulaires (contact, livre d'or, rétractation) : envoi.php les transmet par e-mail à la famille.
+// Formulaires (contact, livre d'or) : envoi.php les transmet par e-mail à la famille.
 // Si l'envoi ne marche pas (site ouvert sur l'ordinateur, hébergeur sans PHP), on propose la messagerie du visiteur, message déjà rempli.
 const parMessagerie = form => {
-  const noms = { nom: 'Nom', email: 'E-mail', telephone: 'Téléphone', 'gite[]': 'Gîte', arrivee: 'Arrivée', depart: 'Départ', personnes: 'Personnes', sejour: 'Séjour', reservation: 'Réservation', articles: 'Articles', motif: 'Motif', message: 'Message' };
+  const noms = { nom: 'Nom', email: 'E-mail', telephone: 'Téléphone', 'gite[]': 'Gîte', arrivee: 'Arrivée', depart: 'Départ', personnes: 'Personnes', sejour: 'Séjour', message: 'Message' };
   const d = new FormData(form), corps = Object.entries(noms).map(([k, t]) => [t, d.getAll(k).filter(Boolean).map(v => /^\d{4}-\d\d-\d\d$/.test(v) ? v.split('-').reverse().join('/') : v).join(', ')]).filter(([, v]) => v).map(([t, v]) => `${t} : ${v}`).join('\n');
-  const sujet = { contact: 'Question sur les gîtes', 'livre-dor': "Un mot pour le livre d'or", retractation: 'Rétractation' }[d.get('formulaire')] || 'Message';
+  const sujet = { contact: 'Question sur les gîtes', 'livre-dor': "Un mot pour le livre d'or" }[d.get('formulaire')] || 'Message';
   return `mailto:${['vs.gatefait', 'gmail.com'].join('@')}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
 };
 document.querySelectorAll('form.form').forEach(form => {
@@ -192,14 +194,14 @@ document.querySelectorAll('form.form').forEach(form => {
     let e = l.querySelector('.err'); if (!e && t) { e = document.createElement('span'); e.className = 'err'; l.append(e); } if (e) e.textContent = t || '';
   };
   const juge = c => {
-    if (c.type === 'checkbox') return c.required && !c.checked ? 'Cochez cette case pour continuer.' : '';
+    if (c.type === 'checkbox') return c.required && !c.checked ? tr('Cochez cette case pour continuer.') : '';
     const v = c.value.trim();
-    if (c.required && !v) return 'Ce champ est obligatoire.';
-    if (c.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Adresse incomplète. Exemple : nom@exemple.fr';
-    if (c.type === 'tel' && v && v.replace(/\D/g, '').length < 9) return 'Numéro incomplet.';
-    if (c.type === 'number' && v && (+v < +c.min || +v > +c.max)) return `Entre ${c.min} et ${c.max} personnes. Au-delà, prenez plusieurs gîtes et dites-le dans le message.`;
-    if (c.name === 'arrivee' && v && v < c.min) return 'Cette date est déjà passée.';
-    if (c.name === 'depart' && v && ch('arrivee').value && v <= ch('arrivee').value) return "Le départ doit être après l'arrivée.";
+    if (c.required && !v) return tr('Ce champ est obligatoire.');
+    if (c.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return tr('Adresse incomplète. Exemple : nom@exemple.fr');
+    if (c.type === 'tel' && v && v.replace(/\D/g, '').length < 9) return tr('Numéro incomplet.');
+    if (c.type === 'number' && v && (+v < +c.min || +v > +c.max)) return tr('Entre {min} et {max} personnes. Au-delà, prenez plusieurs gîtes et dites-le dans le message.').replace('{min}', c.min).replace('{max}', c.max);
+    if (c.name === 'arrivee' && v && v < c.min) return tr('Cette date est déjà passée.');
+    if (c.name === 'depart' && v && ch('arrivee').value && v <= ch('arrivee').value) return tr("Le départ doit être après l'arrivée.");
     return '';
   };
   const champs = [...form.querySelectorAll('input,select,textarea')].filter(c => c.name !== 'gite[]' && c.type !== 'hidden');
@@ -208,15 +210,15 @@ document.querySelectorAll('form.form').forEach(form => {
     e.preventDefault();
     const msg = form.querySelector('.form-msg'), faux = champs.filter(c => { const t = juge(c); erreur(c, t); return t; });
     msg.classList.toggle('erreur', !!faux.length);
-    if (faux.length) { msg.textContent = faux.length > 1 ? `${faux.length} champs sont à corriger.` : '1 champ est à corriger.'; faux[0].focus(); return; }
-    const bouton = form.querySelector('[type=submit]'); bouton.disabled = true; msg.textContent = 'Envoi en cours…';
+    if (faux.length) { msg.textContent = faux.length > 1 ? tr('{n} champs sont à corriger.').replace('{n}', faux.length) : tr('1 champ est à corriger.'); faux[0].focus(); return; }
+    const bouton = form.querySelector('[type=submit]'); bouton.disabled = true; msg.textContent = tr('Envoi en cours…');
     try {
       const r = await fetch(form.dataset.envoi, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) }), j = await r.json();
       if (!j.ok) { msg.classList.add('erreur'); msg.textContent = j.message; if (r.status >= 500) throw 0; }
       else { msg.textContent = j.message; form.reset(); }
     } catch {
       msg.classList.add('erreur');
-      msg.innerHTML = `L'envoi n'a pas fonctionné d'ici. <a class="btn" href="${parMessagerie(form).replace(/"/g, '&quot;')}">Envoyer avec ma messagerie</a> ou appelez le <a href="tel:+33677753334">06 77 75 33 34</a>.`;
+      msg.innerHTML = `${tr("L'envoi n'a pas fonctionné d'ici.")} <a class="btn" href="${parMessagerie(form).replace(/"/g, '&quot;')}">${tr('Envoyer avec ma messagerie')}</a> ${tr('ou appelez le')} <a href="tel:+33677753334">06 77 75 33 34</a>.`;
     }
     bouton.disabled = false;
   });
