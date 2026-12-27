@@ -474,18 +474,18 @@ figure.bandeau img{width:100%;aspect-ratio:21/8;object-fit:cover;border-radius:v
 .histoire .mosaique{margin-top:48px}
 
 /* Logos sans cercle : seul le dessin est affiché */
-.brand .logo{width:auto;height:128px;margin:40px 0 -40px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55)) drop-shadow(0 2px 12px rgba(0,0,0,.45))}
+.brand .logo{width:auto;height:192px;margin:72px 0 -72px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
 .site-header.scrolled .brand .logo{width:auto;height:58px;margin:0;filter:none}
-@media (max-width:1100px){.brand .logo{width:auto;height:84px;margin:20px 0 -20px}.site-header.scrolled .brand .logo{width:auto;height:52px;margin:0}}
+@media (max-width:1100px){.brand .logo{width:auto;height:126px;margin:41px 0 -41px}.site-header.scrolled .brand .logo{width:auto;height:52px;margin:0}}
 .pied-marque img{width:auto;height:140px}
 .signature-logo{width:auto;height:110px}
 .contact-marque img{width:auto;height:90px}
 .livre-tete img{width:auto;height:88px}
 /* Voile doux derrière le logo pour qu'il reste lisible sur les photos claires (neige…) */
 .brand{position:relative}
-.brand::before{content:"";position:absolute;left:-24px;top:4px;width:196px;height:160px;background:radial-gradient(closest-side,rgba(12,18,16,.55),rgba(12,18,16,.32) 60%,rgba(12,18,16,0));z-index:-1;pointer-events:none;transition:opacity .35s}
+.brand::before{content:"";position:absolute;left:-36px;top:40px;width:294px;height:240px;background:radial-gradient(closest-side,rgba(12,18,16,.2),rgba(12,18,16,.1) 60%,rgba(12,18,16,0));z-index:-1;pointer-events:none;transition:opacity .35s}
 .site-header.scrolled .brand::before{opacity:0}
-@media (max-width:1100px){.brand::before{left:-16px;top:-2px;width:130px;height:108px}}
+@media (max-width:1100px){.brand::before{left:-24px;top:22px;width:194px;height:160px}}
 .hero::after{background:linear-gradient(180deg,rgba(18,26,23,.6) 0%,rgba(18,26,23,.15) 32%,rgba(18,26,23,0) 45%,rgba(18,26,23,.78) 100%)}
 
 .brand .logo{transition:width .35s ease,height .35s ease,margin .35s ease,transform .35s ease,opacity .35s ease}
@@ -1191,3 +1191,17 @@ section.sous-intro{padding-top:0}
 /* Links from translated pages to pages that exist only in French */
 .nav a[hreflang=fr]::after,main p a[hreflang=fr]::after,main .tete-section a[hreflang=fr]::after,.site-footer a[hreflang=fr]::after{content:" (FR)"!important;position:static!important;background:none!important;font-size:.8em;opacity:.8;transform:none!important}
 .langues a[hreflang=fr]::after{content:none!important}
+
+/* ---------- Room for the large logo ---------- */
+/* The page title starts below the logo: 192px high on computers, 126px on tablets, 100px on phones */
+.brand{flex:none}
+.tete{padding-top:236px}
+@media (max-width:1100px){.tete{padding-top:172px}}
+/* Phones: no room beside the buttons, so the logo hangs below them until the page scrolls */
+@media (max-width:480px){
+  .brand{flex:0 1 60px;min-width:0;height:84px}
+  .brand .logo,.site-header.scrolled .brand .logo{object-fit:contain;object-position:left}
+  .site-header:not(.scrolled) .brand .logo{position:absolute;left:0;top:66px;height:100px;max-width:none;margin:0}
+  .brand::before{left:-18px;top:54px;width:152px;height:126px}
+  .hero.accueil .wrap{padding-top:176px}
+}
