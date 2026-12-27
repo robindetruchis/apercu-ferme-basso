@@ -115,11 +115,11 @@ document.querySelectorAll('.carrousel').forEach(c => {
   c.querySelector('.c-suiv').onclick = () => piste.scrollBy({ left: pas(), behavior: calme ? 'auto' : 'smooth' });
 });
 
-// Vidéo YouTube chargée seulement au clic
+// YouTube video of la-ferme.html (French only), loaded on click
 document.querySelectorAll('.video[data-youtube]').forEach(v => {
   v.querySelector('.lecture').addEventListener('click', () => {
     const id = v.dataset.youtube;
-    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${tr('Présentation des gîtes de la Ferme Basso')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">${tr('Ouvrir sur YouTube')}</a>`;
+    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Un été à la ferme" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><a class="repli" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Ouvrir sur YouTube</a>`;
   });
 });
 
