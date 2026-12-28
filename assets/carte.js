@@ -1,6 +1,8 @@
 /* Carte des randonnées de la Ferme Basso.
    Fond de carte : IGN (Géoplateforme), gratuit et sans clé. Aucune bibliothèque extérieure. */
 (() => {
+// tr() (translations) and ASSETS (path to the assets folder) come from site.js
+const LANGUE = document.documentElement.lang === 'en' ? 'en-GB' : 'fr-FR'; // 1,250.5 or 1 250,5, as in the pages
 const FONDS = {
   plan:  { nom: 'Plan', url: (z, x, y) => `https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/png&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}` },
   photo: { nom: 'Vue aérienne', url: (z, x, y) => `https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/jpeg&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}` }
@@ -22,10 +24,10 @@ class Carte {
     el.tabIndex = 0;
     el.setAttribute('role', 'region');
     el.innerHTML = `<div class="c-tuiles"></div><svg class="c-traces" aria-hidden="true"><g></g></svg><div class="c-points"></div>
-      <div class="c-ctrl"><button type="button" data-z="1" aria-label="Zoomer">+</button><button type="button" data-z="-1" aria-label="Dézoomer">−</button></div>
-      <div class="c-haut"><div class="c-fonds" role="group" aria-label="Fond de carte">${Object.entries(FONDS).map(([k, f]) => `<button type="button" data-fond="${k}" aria-pressed="${k === 'plan'}">${f.nom}</button>`).join('')}</div>
-      <button type="button" class="c-plein" aria-pressed="false">Plein écran</button><button type="button" class="c-tout">Recentrer</button></div>
-      <div class="c-indice" aria-hidden="true"></div><p class="c-panne" hidden>Le fond de carte ne se charge pas. Vérifiez votre connexion ; le tracé et le GPX restent disponibles.</p>
+      <div class="c-ctrl"><button type="button" data-z="1" aria-label="${tr('Zoomer')}">+</button><button type="button" data-z="-1" aria-label="${tr('Dézoomer')}">−</button></div>
+      <div class="c-haut"><div class="c-fonds" role="group" aria-label="${tr('Fond de carte')}">${Object.entries(FONDS).map(([k, f]) => `<button type="button" data-fond="${k}" aria-pressed="${k === 'plan'}">${tr(f.nom)}</button>`).join('')}</div>
+      <button type="button" class="c-plein" aria-pressed="false">${tr('Plein écran')}</button><button type="button" class="c-tout">${tr('Recentrer')}</button></div>
+      <div class="c-indice" aria-hidden="true"></div><p class="c-panne" hidden>${tr('Le fond de carte ne se charge pas. Vérifiez votre connexion ; le tracé et le GPX restent disponibles.')}</p>
       <div class="c-attrib">© <a href="https://www.ign.fr/" target="_blank" rel="noopener">IGN</a></div>`;
     this.dT = el.querySelector('.c-tuiles'); this.dP = el.querySelector('.c-points');
     this.g = el.querySelector('.c-traces g'); this.indice = el.querySelector('.c-indice');
@@ -117,7 +119,7 @@ class Carte {
   dis(t) { this.indice.textContent = t; this.el.classList.add('indique'); clearTimeout(this.ti); this.ti = setTimeout(() => this.el.classList.remove('indique'), 1400); }
   plein(o) {
     this.el.classList.toggle('plein', o); document.documentElement.classList.toggle('carte-pleine', o);
-    const b = this.el.querySelector('.c-plein'); b.setAttribute('aria-pressed', o); b.textContent = o ? 'Quitter le plein écran' : 'Plein écran';
+    const b = this.el.querySelector('.c-plein'); b.setAttribute('aria-pressed', o); b.textContent = tr(o ? 'Quitter le plein écran' : 'Plein écran');
     requestAnimationFrame(() => { this.mesure(); this.recadre(this.cible); });
   }
   ecoute() {
@@ -137,14 +139,14 @@ class Carte {
     el.addEventListener('dblclick', e => { if (!e.target.closest('button,a')) this.zoom(1, ...pos(e), true); });
     el.addEventListener('wheel', e => {
       if (e.ctrlKey || e.metaKey || this.actif || el.classList.contains('plein')) { e.preventDefault(); this.zoom(borne(-e.deltaY * (e.deltaMode ? .05 : .004), -.6, .6), ...pos(e)); }
-      else this.dis('Cliquez sur la carte pour zoomer avec la molette');
+      else this.dis(tr('Cliquez sur la carte pour zoomer avec la molette'));
     }, { passive: false });
     let tt = null;
     const etat = e => { const r = el.getBoundingClientRect(), T = [...e.touches].map(t => [t.clientX - r.left, t.clientY - r.top]); const x = T.reduce((s, t) => s + t[0], 0) / T.length, y = T.reduce((s, t) => s + t[1], 0) / T.length; return { n: T.length, x, y, e: T.length > 1 ? Math.hypot(T[0][0] - T[1][0], T[0][1] - T[1][1]) : 0 }; };
     el.addEventListener('touchstart', e => { tt = etat(e); this.aBouge = false; }, { passive: true });
     el.addEventListener('touchmove', e => {
       const s = etat(e); if (!tt) { tt = s; return; }
-      if (s.n < 2 && !el.classList.contains('plein')) { this.dis('Utilisez deux doigts pour déplacer la carte'); return; }
+      if (s.n < 2 && !el.classList.contains('plein')) { this.dis(tr('Utilisez deux doigts pour déplacer la carte')); return; }
       if (e.cancelable) e.preventDefault(); this.aBouge = true;
       if (s.n === tt.n) { if (s.e && tt.e) { const z = Math.log2(s.e / tt.e); this.zoom(z, s.x, s.y); } this.bouge(s.x - tt.x, s.y - tt.y); }
       tt = s;
@@ -165,7 +167,7 @@ class Carte {
 class Profil {
   constructor(el, surPoint) {
     this.el = el; this.surPoint = surPoint; el.classList.add('profil'); el.tabIndex = 0;
-    el.setAttribute('role', 'slider'); el.setAttribute('aria-label', "Profil d'altitude : flèches gauche et droite pour suivre le parcours"); el.setAttribute('aria-valuemin', 0);
+    el.setAttribute('role', 'slider'); el.setAttribute('aria-label', tr("Profil d'altitude : flèches gauche et droite pour suivre le parcours")); el.setAttribute('aria-valuemin', 0);
     new ResizeObserver(() => this.trace && this.dessine()).observe(el);
     const va = x => { const r = el.getBoundingClientRect(); this.a((x - r.left - this.mg) / (this.L - this.mg - this.md) * this.total); };
     el.addEventListener('pointermove', e => { if (this.trace) va(e.clientX); });
@@ -184,7 +186,7 @@ class Profil {
     this.a0 = Math.floor((mn - ec * .08) / pas) * pas; this.a1 = Math.ceil((mx + ec * .1) / pas) * pas;
     this.mg = 62; this.md = 14; this.mh = 14; this.mb = 28;
     this.X = d => this.mg + d / this.total * (L - this.mg - this.md); this.Y = a => H - this.mb - (a - this.a0) / (this.a1 - this.a0) * (H - this.mb - this.mh);
-    const nb = v => v.toLocaleString('fr-FR'); let s = '';
+    const nb = v => v.toLocaleString(LANGUE); let s = '';
     for (let a = this.a0; a <= this.a1; a += pas) s += `<line class="gr" x1="${this.mg}" x2="${L - this.md}" y1="${this.Y(a)}" y2="${this.Y(a)}"/><text x="${this.mg - 8}" y="${this.Y(a) + 4}" text-anchor="end">${nb(a)} m</text>`;
     const km = this.total / 1000, pk = [.1, .5, 1, 2, 5].find(v => km / v <= (L < 500 ? 5 : 11)) || 5;
     for (let k = 0; k <= km + 1e-6; k += pk) { const x = this.X(k * 1000); if (x < L - 24 || k === 0) s += `<text x="${x}" y="${H - 8}" text-anchor="${k ? 'middle' : 'start'}">${nb(+k.toFixed(1))}${k ? '' : ' km'}</text>`; }
@@ -199,7 +201,7 @@ class Profil {
     const a = p[i - 1], b = p[i], k = b.d > a.d ? borne((d - a.d) / (b.d - a.d), 0, 1) : 0, m = c => a[c] + (b[c] - a[c]) * k;
     const x = this.X(d), y = this.Y(m('alt')); this.v.setAttribute('visibility', 'visible');
     const l = this.v.firstChild, c = this.v.lastChild; l.setAttribute('x1', x); l.setAttribute('x2', x); c.setAttribute('cx', x); c.setAttribute('cy', y);
-    const t = `${(d / 1000).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} km, ${Math.round(m('alt')).toLocaleString('fr-FR')} m`;
+    const t = `${(d / 1000).toLocaleString(LANGUE, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} km, ${Math.round(m('alt')).toLocaleString(LANGUE)} m`;
     this.b.hidden = false; this.b.textContent = t; const w = this.b.offsetWidth; this.b.style.left = borne(x - w / 2, 0, this.L - w) + 'px'; this.b.style.top = Math.max(0, y - 42) + 'px';
     this.el.setAttribute('aria-valuenow', Math.round(d)); this.el.setAttribute('aria-valuetext', t);
     this.surPoint({ lat: m('lat'), lon: m('lon') });
@@ -214,14 +216,14 @@ document.querySelectorAll('[data-rando]').forEach(z => {
   const n = z.dataset.rando, T = window.TRACES[n], pts = JSON.parse(z.dataset.points || '[]');
   const boutons = [...z.querySelectorAll('[data-variante]')], volets = [...z.querySelectorAll('[data-volet]')], gpx = z.querySelector('.gpx-lien');
   const carte = new Carte(z.querySelector('.zone-carte'), { traces: T.map((t, i) => ({ ...t, id: t.c, couleur: i % 2 ? 'b' : 'a' })), points: [ferme, ...pts], surTrace: c => choisit(c) });
-  carte.el.setAttribute('aria-label', 'Carte du parcours');
+  carte.el.setAttribute('aria-label', tr('Carte du parcours'));
   const profil = new Profil(z.querySelector('.zone-profil'), p => carte.place(p));
   const ensemble = z.dataset.ensemble === '1';
   function choisit(c, premier) {
     const t = T.find(x => x.c === c);
     boutons.forEach(b => b.setAttribute('aria-pressed', b.dataset.variante === c)); volets.forEach(v => { v.hidden = v.dataset.volet !== c; });
     if (T.length > 1) carte.montre([c]);
-    profil.montre(t); if (gpx) { gpx.href = 'assets/gpx/' + t.g; gpx.setAttribute('download', t.g); const s = gpx.querySelector('span'); if (s) s.textContent = T.length > 1 ? ` : ${t.n.charAt(0).toLowerCase() + t.n.slice(1)}` : ''; }
+    profil.montre(t); if (gpx) { gpx.href = ASSETS + 'gpx/' + t.g; gpx.setAttribute('download', t.g); const s = gpx.querySelector('span'), nom = tr(t.n); if (s) s.textContent = T.length > 1 ? `${tr(' : ')}${nom.charAt(0).toLowerCase() + nom.slice(1)}` : ''; }
     if (!ensemble) { carte.cible = [c]; carte.recadre([c], !premier); }
   }
   boutons.forEach(b => b.addEventListener('click', () => choisit(b.dataset.variante)));
@@ -243,24 +245,24 @@ if (tous) {
     nom.hidden = true;
     if (L.length === 1) { location.href = lienDe(L[0]).getAttribute('href'); return; }
     choix = L[0]; carte.montre(L.flatMap(de)); fiches.forEach(f => f.classList.toggle('choisie', L.includes(f.dataset.fiche)));
-    info.hidden = false; info.innerHTML = `<button type="button" aria-label="Fermer">✕</button><b>${L.length} randonnées passent ici</b><ul>${L.map(n => `<li><a href="${lienDe(n).getAttribute('href')}">${n}. ${lienDe(n).textContent}</a></li>`).join('')}</ul>`;
+    info.hidden = false; info.innerHTML = `<button type="button" aria-label="${tr('Fermer')}">✕</button><b>${tr('{n} randonnées passent ici').replace('{n}', L.length)}</b><ul>${L.map(n => `<li><a href="${lienDe(n).getAttribute('href')}">${n}. ${lienDe(n).textContent}</a></li>`).join('')}</ul>`;
     info.querySelector('button').onclick = () => fixe(null); info.querySelector('a').focus({ preventScroll: true });
   };
   // au survol, le nom de la randonnée suit la souris
   nom.className = 'c-nom'; nom.hidden = true; nom.setAttribute('aria-hidden', 'true'); tous.append(nom);
   tous.addEventListener('mousemove', e => {
     const L = e.buttons || !e.target.classList.contains('zone') ? [] : numeros(carte.sous(e)); nom.hidden = !L.length; if (!L.length) return;
-    nom.textContent = L.length === 1 ? `${L[0]}. ${lienDe(L[0]).textContent}` : `${L.length} randonnées passent ici`;
+    nom.textContent = L.length === 1 ? `${L[0]}. ${lienDe(L[0]).textContent}` : `${tr('{n} randonnées passent ici').replace('{n}', L.length)}`;
     const r = tous.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, w = nom.offsetWidth;
     nom.style.transform = `translate(${borne(x - w / 2, 6, Math.max(6, r.width - w - 6))}px,${y > 60 ? y - nom.offsetHeight - 16 : y + 22}px)`;
   });
   tous.addEventListener('mouseleave', () => { nom.hidden = true; });
-  tous.setAttribute('aria-label', 'Carte des douze randonnées');
+  tous.setAttribute('aria-label', tr('Carte des douze randonnées'));
   const fixe = n => {
     choix = n; carte.montre(n ? de(n) : null); fiches.forEach(f => f.classList.toggle('choisie', f.dataset.fiche === n));
     if (!n) { info.hidden = true; carte.bas = 0; return; }
     const f = fiches.find(x => x.dataset.fiche === n);
-    info.hidden = false; info.innerHTML = `<button type="button" aria-label="Fermer">✕</button><b>${f.querySelector('h3').textContent}</b><span>${f.dataset.resume}</span><a class="btn" href="${f.querySelector('a').getAttribute('href')}">Voir la randonnée</a>`;
+    info.hidden = false; info.innerHTML = `<button type="button" aria-label="${tr('Fermer')}">✕</button><b>${f.querySelector('h3').textContent}</b><span>${f.dataset.resume}</span><a class="btn" href="${f.querySelector('a').getAttribute('href')}">${tr('Voir la randonnée')}</a>`;
     carte.bas = info.offsetHeight + 60;
     info.querySelector('button').onclick = () => { fixe(null); carte.recadre(null, true); };
   };
@@ -273,7 +275,7 @@ if (tous) {
   filtres.forEach(b => b.addEventListener('click', () => {
     filtres.forEach(x => x.setAttribute('aria-pressed', x === b)); const v = b.dataset.niveau; let k = 0; const caches = [];
     fiches.forEach(f => { const ok = v === 'tous' || f.dataset.niveaux.split(' ').includes(v); f.hidden = !ok; if (ok) k++; else caches.push(...de(f.dataset.fiche)); });
-    compte.textContent = k + (k > 1 ? ' randonnées' : ' randonnée'); fixe(null); carte.cache(caches); carte.recadre(null, true);
+    compte.textContent = tr(k > 1 ? '{n} randonnées' : '{n} randonnée').replace('{n}', k); fixe(null); carte.cache(caches); carte.recadre(null, true);
   }));
 }
 })();

@@ -1215,10 +1215,6 @@ section.sous-intro{padding-top:0}
 @media (max-width:1100px){.site-header .wrap{gap:12px}.langues{order:1}.loupe-mobile{order:2}.burger{order:3}.nav{order:4}}
 @media (max-width:420px){.site-header .wrap{gap:6px}.site-header .resa-mobile{flex:none}.langues .deroulant-btn svg{display:none}}
 
-/* Links from translated pages to pages that exist only in French */
-.nav a[hreflang=fr]::after,main p a[hreflang=fr]::after,main .tete-section a[hreflang=fr]::after,.site-footer a[hreflang=fr]::after{content:" (FR)"!important;position:static!important;background:none!important;font-size:.8em;opacity:.8;transform:none!important}
-.langues a[hreflang=fr]::after{content:none!important}
-
 /* ---------- Room for the large logo ---------- */
 /* The page title starts below the logo: 192px high on computers, 126px on tablets, 100px on phones */
 .brand{flex:none}

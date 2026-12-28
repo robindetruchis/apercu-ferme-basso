@@ -2,10 +2,13 @@
    - accents, majuscules, pluriels et terminaisons ignorés
    - fautes de frappe tolérées (une ou deux lettres)
    - synonymes : la liste SENS ci-dessous, à compléter librement
-   Les fiches viennent de recherche-index.js, fabriqué avec le site. */
+   Les fiches viennent de recherche-index.js, fabriqué avec le site.
+   es/, ca/, en/: recherche-index.js (written by tools/translate.py) also brings the words of its language in
+   window.RECHERCHE_MOTS; the French lists and rules below are then not used. */
 (() => {
-  const VIDES = new Set("accepte acceptes autorise autorises admis a au aux avec ce ces cet cette chez comme dans de des du elle en est et il ils je la le les leur lui ma mais me mes moi mon ne nos notre nous on ont ou par pas plus pour que quel quelle quels quelles quand qui sa se ses si son sont sur ta te tes ton tu un une vers vos votre vous y c d j l m n s t qu etre avoir fait faire peut peux pouvez puis il ya comment ou quoi est-ce soit cherche chercher voudrais veux trouver trouve souhaite besoin possible aimerais envie autour pres proche coin ici la-bas tres bien voir savoir connaitre bon bonne meilleur meilleure pendant lors jour jours journee avez vous-avez as ai".split(' '));
-  const SENS = [
+  const MOTS = window.RECHERCHE_MOTS;
+  const VIDES = new Set((MOTS ? MOTS.empty : "accepte acceptes autorise autorises admis a au aux avec ce ces cet cette chez comme dans de des du elle en est et il ils je la le les leur lui ma mais me mes moi mon ne nos notre nous on ont ou par pas plus pour que quel quelle quels quelles quand qui sa se ses si son sont sur ta te tes ton tu un une vers vos votre vous y c d j l m n s t qu etre avoir fait faire peut peux pouvez puis il ya comment ou quoi est-ce soit cherche chercher voudrais veux trouver trouve souhaite besoin possible aimerais envie autour pres proche coin ici la-bas tres bien voir savoir connaitre bon bonne meilleur meilleure pendant lors jour jours journee avez vous-avez as ai").split(' '));
+  const SENS = MOTS ? MOTS.meaning : [
     'enfant gamin gosse bebe bambin famille familial ado adolescent fille garcon kid poussette mome',
     'pluie pleut pleuvoir mauvais orage abri interieur couvert gris averse',
     'randonnee rando marche marcher balade promenade sentier trek trekking randonner promener balader hiking parcours boucle',
@@ -53,13 +56,14 @@
     'barbecue grillade pique-nique jardin terrasse',
     'annuler annulation retracter remboursement'
   ];
-  const norme = t => t.toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/wi[\s-]?fi/g, 'wifi').replace(/\b(2|deux) jours?\b/g, 'deuxjours').replace(/sensations? fortes?/g, 'sensation').replace(/\bgr ?10\b/g, 'grdix').replace(/\b([1-9]|1[0-6]) ?(ans|mois)\b/g, 'enfants').replace(/\b(mamie|mamies|papi|papis|papy|papys|grand mere|grands? parents?|grand pere|seniors?|retraites?|personnes? agees?|ages?|agees?)\b/g, 'tranquille').replace(/\blou(er|ation|ations)\b(?=.*\b(ski|skis|raquette|raquettes|velo|velos|materiel|chaussures)\b)/g, 'magasin').replace(/\blocations?\b(?=.*\b(ski|skis|raquette|raquettes|velo|velos|materiel|chaussures)\b)/g, 'magasin').replace(/\bsuper ?marches?\b/g, 'supermarche').replace(/\b(les|mes|nos|pour|avec|des) (tout[ -])?petits\b/g, 'enfants').replace(/[^a-z0-9]+/g, ' ').trim();
-  const FINS = ['issements', 'issement', 'ements', 'ement', 'ations', 'ation', 'ateur', 'euses', 'euse', 'eurs', 'eur', 'ades', 'ade', 'iques', 'ique', 'antes', 'ante', 'ants', 'ant', 'ees', 'ee', 'aux', 'al', 'ers', 'er', 'ez', 'es', 'ir', 'e', 's', 'x'];
+  const expressions = t => MOTS ? Object.entries(MOTS.phrases).reduce((s, [de, en]) => s.replace(new RegExp(de, 'g'), en), t) : t.replace(/\b(2|deux) jours?\b/g, 'deuxjours').replace(/sensations? fortes?/g, 'sensation').replace(/\bgr ?10\b/g, 'grdix').replace(/\b([1-9]|1[0-6]) ?(ans|mois)\b/g, 'enfants').replace(/\b(mamie|mamies|papi|papis|papy|papys|grand mere|grands? parents?|grand pere|seniors?|retraites?|personnes? agees?|ages?|agees?)\b/g, 'tranquille').replace(/\blou(er|ation|ations)\b(?=.*\b(ski|skis|raquette|raquettes|velo|velos|materiel|chaussures)\b)/g, 'magasin').replace(/\blocations?\b(?=.*\b(ski|skis|raquette|raquettes|velo|velos|materiel|chaussures)\b)/g, 'magasin').replace(/\bsuper ?marches?\b/g, 'supermarche').replace(/\b(les|mes|nos|pour|avec|des) (tout[ -])?petits\b/g, 'enfants'); // phrases read as one word
+  const norme = t => { const s = t.toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/wi[\s-]?fi/g, 'wifi'); return expressions(s).replace(/[^a-z0-9]+/g, ' ').trim(); };
+  const FINS = MOTS ? MOTS.endings : ['issements', 'issement', 'ements', 'ement', 'ations', 'ation', 'ateur', 'euses', 'euse', 'eurs', 'eur', 'ades', 'ade', 'iques', 'ique', 'antes', 'ante', 'ants', 'ant', 'ees', 'ee', 'aux', 'al', 'ers', 'er', 'ez', 'es', 'ir', 'e', 's', 'x'];
   // mots que les règles ci-dessous confondraient
-  const EXCEPTIONS = { planeur: 'planeur', planeurs: 'planeur', planes: 'planes', cours: 'lecon', courses: 'achat', course: 'course', courir: 'course', coureur: 'course', restaurant: 'restaurant', restaurants: 'restaurant', restau: 'restaurant', resto: 'restaurant', restos: 'restaurant', forte: 'intense', fortes: 'intense' };
+  const EXCEPTIONS = MOTS ? {} : { planeur: 'planeur', planeurs: 'planeur', planes: 'planes', cours: 'lecon', courses: 'achat', course: 'course', courir: 'course', coureur: 'course', restaurant: 'restaurant', restaurants: 'restaurant', restau: 'restaurant', resto: 'restaurant', restos: 'restaurant', forte: 'intense', fortes: 'intense' };
   const racine = m => { if (EXCEPTIONS[m]) return EXCEPTIONS[m]; if (m.length < 4 || /\d/.test(m)) return m; for (const f of FINS) if (m.endsWith(f) && m.length - f.length >= (f.length > 2 ? 4 : 3)) return f === 'aux' ? m.slice(0, -3) : m.slice(0, -f.length); return m; };
   // mots trop généraux : ils ne comptent que s'il n'y a rien d'autre
-  const VAGUES = new Set('activite idee loisir occuper occupation chose visite visiter sortie sortir decouvrir vacances sejour ferme planes region montagne gite gites basso week end'.split(' ').map(racine));
+  const VAGUES = new Set((MOTS ? MOTS.vague : 'activite idee loisir occuper occupation chose visite visiter sortie sortir decouvrir vacances sejour ferme planes region montagne gite gites basso week end').split(' ').map(racine));
   // distance de frappe (lettre en trop, manquante, changée ou inversée)
   const ecart = (a, b, max) => {
     if (Math.abs(a.length - b.length) > max) return 9;
@@ -109,9 +113,9 @@
   const chercher = (q, max = 40) => {
     prepare();
     const n = norme(q); if (!n) return [];
-    const pers = n.match(/(\d+)\s*(personne|pers|adulte|couchage|place|ami|convive|pax)/) || n.match(/(?:pour|a|on est|sommes)\s+(\d+)$/), nb = pers ? +pers[1] : 0;
-    let mots = n.split(' ').filter(m => !VIDES.has(m) && !(nb && (+m === nb || /^(personne|pers|adulte|couchage|place|ami)s?$/.test(m))));
-    const activite = /\b(que faire|activite|occuper|occupation|sortie|sortir|visiter|idee|loisir|s amuser)/.test(n);
+    const pers = n.match(/(\d+)\s*(personne|pers|adult|couchage|place|ami|convive|pax|people|guest|friend)/) || n.match(/(?:pour|a|on est|sommes|para|per|for|somos|som)\s+(\d+)$/), nb = pers ? +pers[1] : 0;
+    let mots = n.split(' ').filter(m => !VIDES.has(m) && !(nb && (+m === nb || /^(personn?e|persona|pers|adult[eo]?|couchage|place|ami|amigo|amic|people|guest|friend)s?$/.test(m))));
+    const activite = MOTS ? new RegExp(`\\b(${MOTS.activity})`).test(n) : /\b(que faire|activite|occuper|occupation|sortie|sortir|visiter|idee|loisir|s amuser)/.test(n);
     const chien = /\bchiens?\b/.test(n);
     const precis = mots.filter(m => !VAGUES.has(racine(m)));
     if (precis.length) mots = precis;
@@ -151,7 +155,7 @@
   const montre = q => {
     const L = chercher(q);
     liste.innerHTML = L.map(carte).join('');
-    etat.innerHTML = !q.trim() ? '' : L.length ? `${L.length} résultat${L.length > 1 ? 's' : ''} pour « ${h(q.trim())} »` : `Rien trouvé pour « ${h(q.trim())} ». Essayez un seul mot, regardez <a href="tourisme.html#activites">toutes les activités</a>, ou demandez à Véronique : <a href="tel:+33677753334">06 77 75 33 34</a>.`;
+    etat.innerHTML = !q.trim() ? '' : L.length ? tr(L.length > 1 ? '{n} résultats pour « {q} »' : '{n} résultat pour « {q} »').replace('{n}', L.length).replace('{q}', () => h(q.trim())) : tr('Rien trouvé pour « {q} ». Essayez un seul mot, regardez <a href="tourisme.html#activites">toutes les activités</a>, ou demandez à Véronique : <a href="tel:+33677753334">06 77 75 33 34</a>.').replace('{q}', () => h(q.trim()));
   };
   const q0 = new URLSearchParams(location.search).get('q') || '';
   champ.value = q0; montre(q0);
