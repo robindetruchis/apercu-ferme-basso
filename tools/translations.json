@@ -4370,15 +4370,10 @@
   "Correu electrònic: <a>vs.gatefait@gmail.com</a>",
   "Email: <a>vs.gatefait@gmail.com</a>"
  ],
- "Direction de la publication : Marie Françoise Bigorre<br>Statut du loueur : particulier<br>Numéro SIRET :": [
-  "Dirección de la publicación: Marie Françoise Bigorre<br>Condición de la arrendadora: particular<br>Número SIRET:",
-  "Direcció de la publicació: Marie Françoise Bigorre<br>Condició de l'arrendadora: particular<br>Número SIRET:",
-  "Publication director: Marie Françoise Bigorre<br>Status of the owner: private individual<br>SIRET number:"
- ],
- "à compléter": [
-  "pendiente de completar",
-  "pendent de completar",
-  "to be completed"
+ "Direction de la publication : Marie Françoise Bigorre<br>Statut du loueur : particulier": [
+  "Dirección de la publicación: Marie Françoise Bigorre<br>Condición de la arrendadora: particular",
+  "Direcció de la publicació: Marie Françoise Bigorre<br>Condició de l'arrendadora: particular",
+  "Publication director: Marie Françoise Bigorre<br>Status of the owner: private individual"
  ],
  "Hébergement du site": [
   "Alojamiento web",
