@@ -3,7 +3,7 @@
 
 The French pages at the root are the only source. Edit them, then run:
 
-    python3 tools/translate.py            # write the translated pages, schema.org data and search indexes
+    python3 tools/translate.py            # write the translated pages, schema.org data, search indexes and sitemap
     python3 tools/translate.py --missing  # list French strings without translation
 
 Translations live in tools/translations.json, keyed by the French text:
@@ -19,6 +19,7 @@ from urllib.parse import quote_plus
 
 import schema
 import search_index
+import sitemap
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["es", "ca", "en"]
@@ -210,6 +211,7 @@ def main():
         print(f"{len(pages)} pages written")
         schema.main()
         search_index.main()
+        sitemap.main()
 
 
 if __name__ == "__main__":

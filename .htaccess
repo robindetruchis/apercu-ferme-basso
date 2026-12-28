@@ -1,0 +1,64 @@
+# Redirects for the OVH server (Apache). GitHub Pages ignores this file.
+# Old site: 45 addresses besides the home page, plus a few automatic pages.
+# Keep these rules for good: Google and other sites still link to the old addresses.
+# Flags on the #section rules: NE keeps the "#", QSD drops "?fbclid=…", which would break the section link.
+
+# Without this, Apache can serve la-ferme.html for /la-ferme/ and skip the rules below.
+Options -MultiViews
+RewriteEngine On
+
+# One address for the site: https and www. Only on the real domain, so a test address keeps working.
+RewriteCond %{HTTP_HOST} ^(www\.)?gite-ferme-pyrenees\.com$ [NC]
+RewriteCond %{SERVER_PORT} =80 [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.gite-ferme-pyrenees.com%{REQUEST_URI} [R=301,L]
+
+# One address for each home page: / instead of /index.html
+RewriteCond %{THE_REQUEST} \s/(es/|ca/|en/)?index\.html[?\s]
+RewriteRule ^(es/|ca/|en/)?index\.html$ /$1 [R=301,L]
+
+# Gîtes
+RewriteRule ^les-gites/?$ /gites.html [R=301,L]
+RewriteRule ^les-gites/gite-([1-5])(/.*)?$ /gite-$1.html [R=301,L]
+RewriteRule ^les-gites/conditions-de-location/?$ /gites.html#compris [R=301,L,NE,QSD]
+
+# Farm
+RewriteRule ^la-ferme/petit-veau/?$ /la-ferme.html#animaux [R=301,L,NE,QSD]
+RewriteRule ^la-ferme(/en-image)?/?$ /la-ferme.html [R=301,L]
+
+# Things to do
+RewriteRule ^tourisme-en-capcir-cerdagne/?$ /tourisme.html [R=301,L]
+RewriteRule ^tourisme-en-capcir-cerdagne/sports/?$ /sports.html [R=301,L]
+RewriteRule ^tourisme-en-capcir-cerdagne/vtt-en-capcir-cerdagne(/.*)?$ /sports.html#vtt [R=301,L,NE,QSD]
+RewriteRule ^tourisme-en-capcir-cerdagne/hivers/?$ /hiver.html [R=301,L]
+RewriteRule ^tourisme-en-capcir-cerdagne/randonnées-en-capcir-cerdagne/?$ /randonnees.html [R=301,L]
+RewriteRule ^tourisme-en-capcir-cerdagne/randonnées-en-capcir-cerdagne/contempler-les-vallées-d-en-haut/?$ /panoramas.html [R=301,L]
+RewriteRule ^tourisme-en-capcir-cerdagne/randonnées-en-capcir-cerdagne/randonner-la-vallée-d-eyne/?$ /vallee-d-eyne.html [R=301,L]
+RewriteRule ^tourisme/a-découvrir/?$ /a-decouvrir.html [R=301,L]
+RewriteRule ^tourisme/terroir/?$ /a-decouvrir.html#fromage [R=301,L,NE,QSD]
+RewriteRule ^tourisme/planes/?$ /planes.html [R=301,L]
+RewriteRule ^tourisme/(animations|liens-utiles)/?$ /animations.html [R=301,L]
+
+# Outings
+RewriteRule ^week-ends-et-balades/?$ /tourisme.html [R=301,L]
+RewriteRule ^week-ends-et-balades/mont-louis/?$ /a-decouvrir.html#mont-louis [R=301,L,NE,QSD]
+RewriteRule ^week-ends-et-balades/les-5-villages-des-garrotxes/?$ /a-decouvrir.html#villages [R=301,L,NE,QSD]
+RewriteRule ^week-ends-et-balades/balade-énergie-solaire/?$ /sortie-energie-solaire.html [R=301,L]
+RewriteRule ^week-ends-et-balades/balade-au-lac-des-bouillouses/?$ /sortie-lac-des-bouillouses.html [R=301,L]
+RewriteRule ^week-ends-et-balades/randonnée-au-carlit/?$ /sortie-carlit.html [R=301,L]
+RewriteRule ^week-ends-et-balades/balade-en-raquettes/?$ /sortie-raquettes.html [R=301,L]
+RewriteRule ^week-ends-et-balades/balade-gorges-de-carança/?$ /sortie-gorges-de-la-caranca.html [R=301,L]
+RewriteRule ^week-ends-et-balades/balade-lacs-des-camporells/?$ /sortie-lacs-des-camporells.html [R=301,L]
+RewriteRule ^week-ends-et-balades/balade-en-train-jaune-villefranche/?$ /sortie-train-jaune-villefranche.html [R=301,L]
+RewriteRule ^week-ends-et-balades/rando-footing-au-cambre/?$ /sports.html#course [R=301,L,NE,QSD]
+RewriteRule ^week-ends-et-balades/pêche-à-la-truite/?$ /sortie-peche-a-la-truite.html [R=301,L]
+RewriteRule ^week-ends-et-balades/le-parc-animalier-des-angles/?$ /sortie-parc-animalier-des-angles.html [R=301,L]
+RewriteRule ^week-ends-et-balades/randonnée-vallée-de-planes/?$ /sortie-vallee-de-planes.html [R=301,L]
+
+# Practical and legal pages
+RewriteRule ^coté-pratique/?$ /infos-pratiques.html [R=301,L]
+RewriteRule ^coté-pratique/livre-d-or/?$ /infos-pratiques.html#avis [R=301,L,NE,QSD]
+RewriteRule ^coté-pratique/chatbot-ferme-basso/?$ /contact.html [R=301,L]
+RewriteRule ^(about|j/legal-guarantee|j/withdrawal)/?$ /mentions-legales.html [R=301,L]
+RewriteRule ^j/privacy/?$ /confidentialite.html [R=301,L]
+RewriteRule ^sitemap/?$ /plan-du-site.html [R=301,L]
