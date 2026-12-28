@@ -512,7 +512,6 @@ figure.bandeau img{width:100%;aspect-ratio:21/8;object-fit:cover;border-radius:v
 .texte-legal h2:first-child{margin-top:0}
 .texte-legal ul{padding-left:1.2em;margin:0 0 1em}
 .texte-legal li{margin:.35em 0}
-mark.a-completer{background:#F6E3C3;color:#6B4416;padding:1px 8px;border-radius:4px;font-size:.92em;font-weight:600}
 .form label small{font-weight:400;color:var(--lauze);font-size:.9rem}
 .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .plan ul{list-style:none;padding:0}
