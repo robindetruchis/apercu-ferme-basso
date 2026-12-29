@@ -929,11 +929,6 @@
   "El wifi, als gîtes 4 i 5",
   "Wi-Fi, in gîtes 4 and 5"
  ],
- "Tarifs sur Elloha.": [
-  "Tarifas en Elloha.",
-  "Tarifes a Elloha.",
-  "Prices on Elloha."
- ],
  "<b>Deux nuits minimum.</b> Ménage, eau et Wi-Fi compris. Chauffage, draps et linge de toilette en plus : <a>le détail</a>.": [
   "<b>Dos noches como mínimo.</b> Limpieza, agua y wifi incluidos. Calefacción, sábanas y toallas aparte: <a>detalles</a>.",
   "<b>Dues nits com a mínim.</b> Neteja, aigua i wifi inclosos. Calefacció, llençols i tovalloles a part: <a>detalls</a>.",
@@ -2512,11 +2507,6 @@
   "¿Qué no está incluido?",
   "Què no hi està inclòs?",
   "What is not included?"
- ],
- "Le chauffage, les draps et le linge de toilette. Les tarifs sont sur Elloha.": [
-  "La calefacción, las sábanas y las toallas. Las tarifas están en Elloha.",
-  "La calefacció, els llençols i les tovalloles. Les tarifes són a Elloha.",
-  "Heating, bed linen and towels. Prices are on Elloha."
  ],
  "Peut-on venir avec un animal ?": [
   "¿Se puede venir con un animal?",
@@ -8780,11 +8770,6 @@
   "Llençols i tovalloles",
   "Sheets and towels"
  ],
- "En option, à réserver avec le gîte.": [
-  "Opcional, se reserva con el alojamiento.",
-  "Opcional, es reserva amb l'allotjament.",
-  "Optional, to book with the gîte."
- ],
  "Ménage": [
   "Limpieza",
   "Neteja",
@@ -9109,5 +9094,35 @@
   "35,7 km, 2 910 m de subida, de 16 a 17 h de marcha en 2 días.",
   "35,7 km, 2 910 m de pujada, de 16 a 17 h de marxa en 2 dies.",
   "35.7 km, 2,910 m of ascent, 16 to 17 h of walking over 2 days."
+ ],
+ "Tarif du chauffage sur Elloha. Les draps et le linge se demandent avec le formulaire envoyé après la réservation, qui indique les prix.": [
+  "Tarifa de la calefacción en Elloha. Las sábanas y las toallas se piden con el formulario que enviamos después de la reserva, donde figuran los precios.",
+  "Tarifa de la calefacció a Elloha. Els llençols i les tovalloles es demanen amb el formulari que enviem després de la reserva, on consten els preus.",
+  "Heating price on Elloha. Bed linen and towels are requested using the form we send after you book, which shows the prices."
+ ],
+ "Le chauffage, les draps et le linge de toilette. Le tarif du chauffage est sur Elloha. Les draps et le linge se demandent avec le formulaire envoyé après la réservation, qui indique les prix.": [
+  "La calefacción, las sábanas y las toallas. La tarifa de la calefacción está en Elloha. Las sábanas y las toallas se piden con el formulario que enviamos después de la reserva, donde figuran los precios.",
+  "La calefacció, els llençols i les tovalloles. La tarifa de la calefacció és a Elloha. Els llençols i les tovalloles es demanen amb el formulari que enviem després de la reserva, on consten els preus.",
+  "Heating, bed linen and towels. The heating price is on Elloha. Bed linen and towels are requested using the form we send after you book, which shows the prices."
+ ],
+ "Formulaire pour les draps et les serviettes": [
+  "Formulario para las sábanas y las toallas",
+  "Formulari per als llençols i les tovalloles",
+  "Bed linen and towel form"
+ ],
+ "Après la réservation, nous vous envoyons le lien d'un formulaire <strong>Google Forms</strong> pour demander des draps et des serviettes. Il demande votre nom, le gîte, la date d'arrivée et les quantités voulues. Les réponses sont enregistrées dans un tableau Google Sheets, où nous notons aussi les suppléments du séjour. Elles servent uniquement à préparer votre séjour et à calculer ces suppléments.": [
+  "Después de la reserva, le enviamos el enlace a un formulario de <strong>Google Forms</strong> para pedir sábanas y toallas. Solicita su nombre, el alojamiento, la fecha de llegada y las cantidades deseadas. Las respuestas se guardan en una hoja de cálculo de Google Sheets, donde también anotamos los suplementos de la estancia. Solo se utilizan para preparar su estancia y calcular esos suplementos.",
+  "Després de la reserva, us enviem l'enllaç a un formulari de <strong>Google Forms</strong> per demanar llençols i tovalloles. Demana el vostre nom, l'allotjament, la data d'arribada i les quantitats desitjades. Les respostes es desen en un full de càlcul de Google Sheets, on també anotem els suplements de l'estada. Només s'utilitzen per preparar la vostra estada i calcular aquests suplements.",
+  "After you book, we send you a link to a <strong>Google Forms</strong> form for requesting bed linen and towels. It asks for your name, the gîte, your arrival date and the quantities you need. The answers are stored in a Google Sheets spreadsheet, where we also record the extras for your stay. They are used only to prepare your stay and work out those extras."
+ ],
+ "Base légale : l'exécution du contrat de location (article 6, paragraphe 1, point b du RGPD). Ces réponses sont conservées au plus trois ans après le séjour.": [
+  "Base jurídica: la ejecución del contrato de alquiler (artículo 6, apartado 1, letra b del RGPD). Estas respuestas se conservan como máximo tres años después de la estancia.",
+  "Base jurídica: l'execució del contracte de lloguer (article 6, apartat 1, lletra b de l'RGPD). Aquestes respostes es conserven com a màxim tres anys després de l'estada.",
+  "Legal basis: performance of the rental contract (Article 6(1)(b) of the GDPR). These answers are kept for no more than three years after your stay."
+ ],
+ "En option, à demander après la réservation.": [
+  "Opcional, se pide después de la reserva.",
+  "Opcional, es demana després de la reserva.",
+  "Optional, request them after booking."
  ]
 }
