@@ -9085,20 +9085,10 @@
   "L'habitació de la planta baixa",
   "The ground-floor bedroom"
  ],
- "La chambre du rez-de-chaussée, côté fenêtre": [
-  "La habitación de la planta baja, lado ventana",
-  "L'habitació de la planta baixa, costat de la finestra",
-  "The ground-floor bedroom, window side"
- ],
  "La chambre du rez-de-chaussée, le lit double": [
   "La habitación de la planta baja, la cama doble",
   "L'habitació de la planta baixa, el llit doble",
   "The ground-floor bedroom, the double bed"
- ],
- "La chambre du rez-de-chaussée, côté miroir": [
-  "La habitación de la planta baja, lado espejo",
-  "L'habitació de la planta baixa, costat del mirall",
-  "The ground-floor bedroom, mirror side"
  ],
  "La chambre mansardée avec lit double, côté commode": [
   "La habitación abuhardillada con cama doble, lado cómoda",
@@ -9124,11 +9114,6 @@
   "La parte alta del pueblo y las cumbres, por la ventana del tejado",
   "La part alta del poble i els cims, per la finestra de la teulada",
   "The upper village and the peaks, through the skylight"
- ],
- "Les prés, par la fenêtre de toit": [
-  "Los prados, por la ventana del tejado",
-  "Els prats, per la finestra de la teulada",
-  "The meadows, through the skylight"
  ],
  "Le buffet": [
   "El aparador",
@@ -9165,9 +9150,9 @@
   "Veure les 14 fotos",
   "See the 14 photos"
  ],
- "Voir les 15 photos": [
-  "Ver las 15 fotos",
-  "Veure les 15 fotos",
-  "See the 15 photos"
+ "Voir les 11 photos": [
+  "Ver las 11 fotos",
+  "Veure les 11 fotos",
+  "See the 11 photos"
  ]
 }
