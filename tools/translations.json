@@ -884,25 +884,10 @@
   "La cuina",
   "The kitchen"
  ],
- "Le poêle": [
-  "La estufa",
-  "L'estufa",
-  "The stove"
- ],
  "Une chambre avec lit double": [
   "Una habitación con cama doble",
   "Una habitació amb llit doble",
   "A bedroom with a double bed"
- ],
- "Une chambre": [
-  "Una habitación",
-  "Una habitació",
-  "A bedroom"
- ],
- "Une chambre sous les toits": [
-  "Una habitación bajo el tejado",
-  "Una habitació sota la teulada",
-  "An attic bedroom"
  ],
  "Un lit simple": [
   "Una cama individual",
@@ -973,16 +958,6 @@
   "El comedor y el salón",
   "El menjador i la sala",
   "The dining area and sitting room"
- ],
- "La cheminée": [
-  "La chimenea",
-  "La llar de foc",
-  "The fireplace"
- ],
- "L'autre lit simple": [
-  "La otra cama individual",
-  "L'altre llit individual",
-  "The other single bed"
  ],
  "La douche": [
   "La ducha",
@@ -2404,20 +2379,10 @@
   "8 places a les habitacions i 2 més al sofà llit de la sala.",
   "Sleeps 8 in the bedrooms, plus 2 on the living-room sofa bed."
  ],
- "Voir les 9 photos": [
-  "Ver las 9 fotos",
-  "Veure les 9 fotos",
-  "See the 9 photos"
- ],
  "Voir les 10 photos": [
   "Ver las 10 fotos",
   "Veure les 10 fotos",
   "See the 10 photos"
- ],
- "Voir les 12 photos": [
-  "Ver las 12 fotos",
-  "Veure les 12 fotos",
-  "See the 12 photos"
  ],
  "Voir les 16 photos": [
   "Ver las 16 fotos",
@@ -9109,5 +9074,100 @@
   "35,7 km, 2 910 m de subida, de 16 a 17 h de marcha en 2 días.",
   "35,7 km, 2 910 m de pujada, de 16 a 17 h de marxa en 2 dies.",
   "35.7 km, 2,910 m of ascent, 16 to 17 h of walking over 2 days."
+ ],
+ "La cuisine et le poêle": [
+  "La cocina y la estufa",
+  "La cuina i l'estufa",
+  "The kitchen and the stove"
+ ],
+ "La chambre du rez-de-chaussée": [
+  "La habitación de la planta baja",
+  "L'habitació de la planta baixa",
+  "The ground-floor bedroom"
+ ],
+ "La chambre du rez-de-chaussée, côté fenêtre": [
+  "La habitación de la planta baja, lado ventana",
+  "L'habitació de la planta baixa, costat de la finestra",
+  "The ground-floor bedroom, window side"
+ ],
+ "La chambre du rez-de-chaussée, le lit double": [
+  "La habitación de la planta baja, la cama doble",
+  "L'habitació de la planta baixa, el llit doble",
+  "The ground-floor bedroom, the double bed"
+ ],
+ "La chambre du rez-de-chaussée, côté miroir": [
+  "La habitación de la planta baja, lado espejo",
+  "L'habitació de la planta baixa, costat del mirall",
+  "The ground-floor bedroom, mirror side"
+ ],
+ "La chambre mansardée avec lit double, côté commode": [
+  "La habitación abuhardillada con cama doble, lado cómoda",
+  "L'habitació sota teulada amb llit doble, costat de la calaixera",
+  "The attic bedroom with a double bed, chest of drawers side"
+ ],
+ "La chambre mansardée à deux lits": [
+  "La habitación abuhardillada de dos camas",
+  "L'habitació sota teulada de dos llits",
+  "The attic bedroom with two beds"
+ ],
+ "La chambre mansardée à deux lits, côté fenêtre": [
+  "La habitación abuhardillada de dos camas, lado ventana",
+  "L'habitació sota teulada de dos llits, costat de la finestra",
+  "The attic bedroom with two beds, window side"
+ ],
+ "L'escalier et la cheminée": [
+  "La escalera y la chimenea",
+  "L'escala i la llar de foc",
+  "The stairs and the fireplace"
+ ],
+ "Le haut du village et les sommets, par la fenêtre de toit": [
+  "La parte alta del pueblo y las cumbres, por la ventana del tejado",
+  "La part alta del poble i els cims, per la finestra de la teulada",
+  "The upper village and the peaks, through the skylight"
+ ],
+ "Les prés, par la fenêtre de toit": [
+  "Los prados, por la ventana del tejado",
+  "Els prats, per la finestra de la teulada",
+  "The meadows, through the skylight"
+ ],
+ "Le buffet": [
+  "El aparador",
+  "El bufet",
+  "The sideboard"
+ ],
+ "La chambre avec lit double": [
+  "La habitación con cama doble",
+  "L'habitació amb llit doble",
+  "The bedroom with a double bed"
+ ],
+ "La chambre avec lit double, côté fenêtre": [
+  "La habitación con cama doble, lado ventana",
+  "L'habitació amb llit doble, costat de la finestra",
+  "The bedroom with a double bed, window side"
+ ],
+ "La chambre avec lit double, côté commode": [
+  "La habitación con cama doble, lado cómoda",
+  "L'habitació amb llit doble, costat de la calaixera",
+  "The bedroom with a double bed, chest of drawers side"
+ ],
+ "Le couloir": [
+  "El pasillo",
+  "El passadís",
+  "The hallway"
+ ],
+ "Le haut du village, depuis le séjour": [
+  "La parte alta del pueblo, desde el salón",
+  "La part alta del poble, des de la sala",
+  "The upper village, from the living room"
+ ],
+ "Voir les 14 photos": [
+  "Ver las 14 fotos",
+  "Veure les 14 fotos",
+  "See the 14 photos"
+ ],
+ "Voir les 15 photos": [
+  "Ver las 15 fotos",
+  "Veure les 15 fotos",
+  "See the 15 photos"
  ]
 }
