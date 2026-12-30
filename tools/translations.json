@@ -1109,16 +1109,6 @@
   "La sala i la cuina",
   "The living room and kitchen"
  ],
- "Le séjour, depuis la cuisine": [
-  "El salón, desde la cocina",
-  "La sala, des de la cuina",
-  "The living room, from the kitchen"
- ],
- "L'autre chambre avec lit double": [
-  "La otra habitación con cama doble",
-  "L'altra habitació amb llit doble",
-  "The other bedroom with a double bed"
- ],
  "Vers les chambres": [
   "Hacia las habitaciones",
   "Cap a les habitacions",
@@ -2378,11 +2368,6 @@
   "8 plazas en las habitaciones y 2 más en el sofá cama del salón.",
   "8 places a les habitacions i 2 més al sofà llit de la sala.",
   "Sleeps 8 in the bedrooms, plus 2 on the living-room sofa bed."
- ],
- "Voir les 10 photos": [
-  "Ver las 10 fotos",
-  "Veure les 10 fotos",
-  "See the 10 photos"
  ],
  "Voir les 16 photos": [
   "Ver las 16 fotos",
@@ -9159,5 +9144,45 @@
   "Ver las 15 fotos",
   "Veure les 15 fotos",
   "See the 15 photos"
+ ],
+ "Le coin repas et la cuisine": [
+  "El comedor y la cocina",
+  "El menjador i la cuina",
+  "The dining area and kitchen"
+ ],
+ "La cuisine, côté four": [
+  "La cocina, lado horno",
+  "La cuina, costat del forn",
+  "The kitchen, oven side"
+ ],
+ "La première chambre avec lit double": [
+  "La primera habitación con cama doble",
+  "La primera habitació amb llit doble",
+  "The first bedroom with a double bed"
+ ],
+ "La première chambre, côté lit": [
+  "La primera habitación, lado cama",
+  "La primera habitació, costat del llit",
+  "The first bedroom, bed side"
+ ],
+ "La deuxième chambre avec lit double": [
+  "La segunda habitación con cama doble",
+  "La segona habitació amb llit doble",
+  "The second bedroom with a double bed"
+ ],
+ "La deuxième chambre, côté couloir": [
+  "La segunda habitación, lado pasillo",
+  "La segona habitació, costat del passadís",
+  "The second bedroom, hallway side"
+ ],
+ "La salle d'eau, côté fenêtre": [
+  "El cuarto de baño, lado ventana",
+  "El bany, costat de la finestra",
+  "The shower room, window side"
+ ],
+ "Voir les 13 photos": [
+  "Ver las 13 fotos",
+  "Veure les 13 fotos",
+  "See the 13 photos"
  ]
 }
